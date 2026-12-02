@@ -4,10 +4,10 @@ import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import AffiliateDisclosure from '../../../components/AffiliateDisclosure.astro';
 import MerchantLink from '../../../components/MerchantLink.astro';
 import SourceBlock from '../../../components/SourceBlock.astro';
-const title = 'SelectVerdict SEO Tools Benchmark #1';
-const description = 'A reproducible SE Ranking and Mangools benchmark using 25 frozen keywords, six SERPs, rank tracking, domain research, and backlink evidence.';
+const title = "SEO Benchmarking Tools: SE Ranking vs. Mangools Hands-On Test";
+const description = "Compare SEO benchmarking tools using 25 frozen keywords, six SERPs, rank tracking and backlinks. See actual coverage, missing results and limitations from our September test.";
 const canonical = '/guides/seo-tools-benchmark-1/';
-const schema = {'@context':'https://schema.org','@type':'Article',headline:title,description,datePublished:'2026-09-21',dateModified:'2026-09-21',author:{'@type':'Organization',name:'SelectVerdict'},publisher:{'@type':'Organization',name:'SelectVerdict'}};
+const schema = {'@context':'https://schema.org','@type':'Article',headline:title,description,datePublished:'2026-09-21',dateModified: '2026-12-02',author:{'@type':'Organization',name:'SelectVerdict'},publisher:{'@type':'Organization',name:'SelectVerdict'}};
 const sources = [
  {title:'Frozen Phase 1A Test Protocol v1',url:'https://github.com/elgaross-pixel/selectverdict/blob/main/PHASE-1A-TEST-PROTOCOL-v1.md',publisher:'SelectVerdict',accessedAt:new Date('2026-09-21'),supports:'Predefined environment, keywords, domains, SERP sample, fields, evidence statuses, and comparison rules.'},
  {title:'SE Ranking hands-on results',url:'https://github.com/elgaross-pixel/selectverdict/blob/main/evidence/phase-1a/seranking/2026-09-21/P1A-20260921-SERANKING-RESULTS-001.md',publisher:'SelectVerdict',accessedAt:new Date('2026-09-21'),supports:'Verified SE Ranking run.'},
@@ -25,13 +25,14 @@ const coverage = [
 ---
 <BaseLayout title={title} description={description} canonical={canonical} schema={schema}>
 <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Software',href:'/software/'},{label:'SEO Tools Benchmark #1'}]}/>
-<article><header class="section"><div class="container"><p class="eyebrow">Reproducible benchmark</p><h1>{title}</h1><p class="lede">We froze the inputs before testing and preserved missing data instead of manufacturing a winner.</p><p class="meta">Published September 21, 2026 · Evidence verified September 21, 2026</p></div></header>
+<article><header class="section"><div class="container"><p class="eyebrow">Reproducible benchmark</p><h1>{title}</h1><p class="lede">We froze the inputs before testing and preserved missing data instead of manufacturing a winner.</p><p class="meta">Published September 21, 2026 · Evidence verified September 21, 2026 · Editorially updated December 2, 2026</p></div></header>
 <div class="narrow prose article-body">
 <AffiliateDisclosure hasRelationship={true}/>
 <aside class="merchant-links" aria-label="Product destinations"><strong>Product destinations:</strong> <MerchantLink href="https://seranking.com/" merchant="se-ranking" product="se-ranking" sourcePage={canonical} affiliate={false} label="Visit SE Ranking (non-affiliate)" /> · <MerchantLink href="https://mangools.com#a6aaf5d686aee08e4110a3d0e" merchant="mangools" product="mangools" sourcePage={canonical} affiliate={true} label="Visit Mangools (affiliate)" /></aside>
 <h2>Why this benchmark exists</h2>
 <p>SEO tools draw from different databases and expose different proprietary scores. Benchmark #1 documents what SE Ranking and Mangools returned on the same fixed inputs. It is not a permanent league table and it has no independent ground truth for volume, difficulty, estimated traffic, or backlink totals.</p>
-<h2>Frozen design</h2>
+<h2>How to compare SEO benchmarking tools</h2><p>For keyword research, rank tracking and backlink analysis, compare tools on the same keywords, market, device, dates and domains. Report returned data and missing observations separately. Our September test found differences in coverage and estimates; it cannot establish which database is more accurate without an independent reference dataset.</p><p>For a buyer, the useful question is which required reports are available within the plan's limits and collection window. This article preserves the frozen experiment; our <a href="/compare/se-ranking-vs-mangools/">SE Ranking vs. Mangools comparison</a> addresses the broader software choice.</p>
+      <h2>Frozen design</h2>
 <p>The dataset contained 25 keywords: ten controls related to existing SelectVerdict funnel-software content and fifteen SEO-tool commercial terms. The six deep-dive queries were “systeme io review,” “systeme io pricing,” “clickfunnels alternatives,” “se ranking vs mangools,” “best affordable seo tools,” and “best rank tracking tools.”</p>
 <p>We tracked selectverdict.com and researched selectverdict.com, semrush.com, ahrefs.com, and moz.com. The primary environment was Google, United States, Desktop, with English where exposed.</p>
 <h2>Coverage result</h2>
@@ -61,6 +62,7 @@ const coverage = [
 <h2>Known limitations</h2>
 <p>This was one observation date. Live SERPs were not simultaneous. SE Ranking used APIs and Mangools used its Free+ browser UI. No paid subscription was purchased, no independent truth set was introduced, and affiliate economics did not influence the technical comparison.</p>
 <p>Continue with the <a href="/compare/se-ranking-vs-mangools/">full comparison</a>, <a href="/reviews/se-ranking/">SE Ranking review</a>, or <a href="/reviews/mangools/">Mangools review</a>.</p>
-<SourceBlock sources={sources}/>
+<h2>Benchmark checklist for your own SEO tools</h2><ol><li>Freeze the keywords, market, device and domains before collection.</li><li>Record plan allowances, successful results, missing rows and observation times.</li><li>Compare only equivalent fields; keep each provider's difficulty and authority metrics separately labeled.</li><li>Calculate the cost per usable observation, including labor, if known.</li><li>Repeat the workload before making claims about consistency or accuracy.</li></ol><p>This checklist is an editorial addition, not a new benchmark run. No frozen inputs, observed results or original test dates have changed.</p>
+      <SourceBlock sources={sources} />
 </div></article></BaseLayout>
 <style>.article-body{padding-block:3rem 5rem}.article-body>:global(*)+:global(*){margin-top:1rem}.article-body>:global(.disclosure){margin-bottom:2rem}.merchant-links{padding:1rem 1.25rem;border:1px solid var(--line);border-radius:.75rem;background:var(--surface-muted)}table{width:100%;border-collapse:collapse;display:block;overflow-x:auto}th,td{padding:.7rem;border:1px solid var(--line);text-align:left;white-space:nowrap}</style>

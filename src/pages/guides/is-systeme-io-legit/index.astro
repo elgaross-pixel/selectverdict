@@ -7,11 +7,11 @@ import { getEntry } from 'astro:content';
 
 const product = await getEntry('products', 'systeme-io');
 if (!product?.data.affiliateUrl || !product.data.hasAffiliateRelationship) throw new Error('Missing verified Systeme.io affiliate configuration.');
-const title = 'Is Systeme.io Legit? Evidence, Risks & What We Verified';
-const description = "We checked Systeme.io's operator, terms, support, product functionality and account rules to assess whether it is a legitimate SaaS platform.";
+const title = "Is Systeme.io Legit and Safe to Use? Evidence, Risks & Complaints";
+const description = "Is Systeme.io legit? Review our real funnel test, support response, dated independent reviews and the risks to check before paying or moving a business.";
 const canonical = '/guides/is-systeme-io-legit/';
 const disclosure = 'SelectVerdict has a Systeme.io affiliate relationship, although this page contains no prominent signup CTA. Affiliate relationships do not determine our conclusions.';
-const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, mainEntityOfPage: new URL(canonical, Astro.site).href, datePublished: '2026-09-07', dateModified: '2026-09-06', author: { '@type': 'Organization', name: 'SelectVerdict' }, publisher: { '@type': 'Organization', name: 'SelectVerdict' } };
+const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, mainEntityOfPage: new URL(canonical, Astro.site).href, datePublished: '2026-09-07', dateModified: '2026-12-02', author: { '@type': 'Organization', name: 'SelectVerdict' }, publisher: { '@type': 'Organization', name: 'SelectVerdict' } };
 const sources = [
   { title: 'systeme.io Terms and Conditions', url: 'https://systeme.io/terms-and-conditions', publisher: 'systeme.io', accessedAt: new Date('2026-09-06'), supports: 'Legal operator, payment processor, subscriptions, refunds, and commercial conditions.' },
   { title: 'systeme.io Help Center', url: 'https://help.systeme.io/', publisher: 'systeme.io', accessedAt: new Date('2026-09-06'), supports: 'Account restriction, sending-control, plan-limit, and product-operation documentation.' },
@@ -22,13 +22,14 @@ const sources = [
 <BaseLayout title={title} description={description} canonical={canonical} schema={schema}>
   <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Software', href: '/software/' }, { label: 'Is Systeme.io Legit?' }]} />
   <article>
-    <header class="section"><div class="container"><p class="eyebrow">Trust investigation</p><h1>{title}</h1><p class="lede">We examined the operator, terms, functioning product, support, account rules, and independent review footprint.</p><p class="meta">Published September 7, 2026 · Evidence last verified September 6, 2026</p></div></header>
+    <header class="section"><div class="container"><p class="eyebrow">Trust investigation</p><h1>{title}</h1><p class="lede">We examined the operator, terms, functioning product, support, account rules, and independent review footprint.</p><p class="meta">Published September 7, 2026 · Evidence last verified September 6, 2026 · Editorially updated December 2, 2026</p></div></header>
     <div class="narrow prose article-body">
       <AffiliateDisclosure hasRelationship text={disclosure} />
       <p><strong>Yes. Based on the evidence we reviewed, Systeme.io is a real operating SaaS business, and we found no evidence that it is a fraudulent service.</strong></p>
       <p>That conclusion is based on more than marketing claims. We found an identifiable legal operator, published commercial terms, functioning software, documented payment processing, an active support operation, independent long-running user-review activity, and a product workflow that we reproduced ourselves.</p>
       <p>But “legit” does not mean “risk-free,” and it does not mean “the best platform for everyone.” Here is the evidence and its limitations.</p>
 
+      <h2>Is Systeme.io safe to use for a small business?</h2><p>Our September test supports the narrower conclusion that the tested lead-generation workflow operated. It does not establish cybersecurity, uninterrupted service, guaranteed payouts, email deliverability or the safety of every account configuration. We did not conduct a security audit or a representative complaints survey.</p><p>Before paying, verify the operator and current <a href="https://systeme.io/terms-and-conditions" rel="noopener">terms</a>, payment-provider eligibility in your country, refund conditions and how you can export contacts. Start with a test funnel rather than transferring all customer data. Our <a href="/guides/systeme-io-free-plan/">Free plan guide</a> describes a low-commitment trial of the workflow.</p>
       <h2>1. There is an identifiable legal operator</h2>
       <p>Systeme.io's published Terms and Conditions identify ITACWT Limited as the business behind transactions covered by those terms. The terms describe pricing, orders, payments, subscription usage limits, and other commercial conditions.</p>
       <p>That matters because a basic legitimacy check should establish who operates the service, not merely whether its website looks professional.</p>
@@ -44,7 +45,7 @@ const sources = [
 
       <h2>4. We received a direct response from Systeme.io Support</h2>
       <p>During our research, conflicting pricing and account-limit information appeared across different Systeme.io surfaces. Rather than guessing, we contacted Systeme.io Support directly.</p>
-      <p>Support clarified that the current standard Startup price for a new US customer is $17 per month, while $27 is previous or legacy pricing that may still appear for some existing accounts. Support also clarified current plan limits where our inspected account display differed from current published information.</p>
+      <p>Support clarified that the September standard Startup price for a new US customer is $17 per month, while $27 is previous or legacy pricing that may still appear for some existing accounts. Support also clarified current plan limits where our inspected account display differed from current published information.</p>
       <p>A functioning support channel that answered detailed product questions is another useful operational signal. It does not prove every future support interaction will be equally good.</p>
 
       <h2>5. Independent review platforms show a substantial user footprint</h2>
@@ -79,6 +80,7 @@ const sources = [
       <p>Our conclusion is yes: Systeme.io is a legitimate operating SaaS platform. The strongest evidence is not a trust badge or marketing testimonial. It is the combination of an identifiable operator, published commercial terms, functioning software, direct support interaction, a substantial independent user-review footprint, and a basic customer-acquisition workflow that we reproduced ourselves.</p>
       <p>The remaining question is whether it is the right platform for the reader's business, not whether the product exists.</p>
       <p class="source-note"><strong>Additional evidence:</strong> Direct Systeme.io Support response received September 6, 2026; SelectVerdict account, live funnel, form, contact, and workflow test.</p>
+      <h2>How to assess Systeme.io reviews and complaints</h2><p>Read recent low-rated reviews alongside positive ones. Separate complaints about billing, account restrictions, support, email delivery and missing functionality. Look for dated, specific examples and any documented resolution. A complaint is a signal to investigate, not proof of fraud; a high average rating is not proof that the same risks are absent. The review counts above are September evidence, not a new December ratings survey.</p>
       <SourceBlock sources={sources} />
     </div>
   </article>
