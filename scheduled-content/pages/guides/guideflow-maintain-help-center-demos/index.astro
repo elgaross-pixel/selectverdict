@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "Guideflow: How to Maintain a Help-Center Demo After the UI Changes";
-const description = "Keep an embedded Guideflow help-center demo accurate when the product interface changes.";
+const title = "Interactive Product Demos in a Help Center: Guideflow Maintenance";
+const description = "Maintain interactive product demos in help-center articles when the software interface changes.";
 const canonical = '/guides/guideflow-maintain-help-center-demos/';
 const product = (await getEntry('products', 'guideflow'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for guideflow');
@@ -18,6 +18,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>Give each demo one owner, one product workflow and a written fallback. In the release checklist for that workflow, add a note naming the support article and demo. When a menu or permission changes, open the help article the way a customer reaches it. Recheck the first action, the changed control and the promised result. If screenshots and live behavior disagree, update the article text and the captured steps together.</p>
     <p>Guideflow <a href="https://docs.guideflow.com/help/sharing-guideflow/embed-your-guideflow" rel="noopener">documents iframe embeds for supported placements</a> and <a href="https://docs.guideflow.com/help/edit-your-guideflow/how-to-edit-a-guideflow" rel="noopener">step editing and preview</a>. Guideflow’s embed instructions require turning on Public access. If the demo must remain restricted, do not make it public just to embed it; use approved written instructions instead. Check whether your help center accepts the embed and provide an ordinary link or written instructions for readers who cannot use it. After editing, open the published viewer and confirm that your intended version is visible; do not assume saving in the editor updates every placement.</p>
     <p>Build a replacement demo only when the task changed materially. If the demonstration merely duplicates a stable two-line instruction, the cheaper fix may be to remove it. Keep interactive assets where doing the action actually prevents confusion.</p>
+    <h2>Interactive product demo maintenance checklist</h2><p>Give each help-center demo an owner, an interface version and a linked support article. Recheck the first action, any modified control and the final result after a release. Keep a plain-text alternative and remove obsolete captures rather than asking customers to follow an incorrect workflow.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>

@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
 import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../../src/components/GuideflowAffiliate.astro';
 import SourceBlock from '../../../../src/components/SourceBlock.astro';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
 import { demoSources } from '../../../../src/lib/demo-editorial-sources';
 
-const title = 'Interactive Demo Analytics: How to Measure the Right Outcomes';
-const description = 'Define demo starts, completions and next-step clicks, then calculate useful rates without claiming that clicks caused sales.';
+const title = "Interactive Demo Analytics: Track Starts, Completion and CTA Clicks";
+const description = "Define demo analytics metrics for interactive product demos, from starts and completion to CTA clicks.";
 const canonical = '/guides/interactive-demo-analytics/';
 const article = getScheduledArticle(canonical, title, description);
 ---
@@ -49,6 +50,8 @@ const article = getScheduledArticle(canonical, title, description);
     <h2>Keep search, demo and business reporting separate</h2>
     <p>Search Console reports activity in Google Search; it does not tell you who finished a demo. Guideflow’s documentation lists views and a completion metric, but describes completion as an average percentage viewed. Do not equate that metric with the share of starters reaching your result unless you have verified the definitions and reporting window. Finally, compare genuine signups, sales or support outcomes in the system that records them. A viewer who chooses to start a demo may already have higher intent, so comparing starters with non-starters does not isolate the demo’s effect.</p>
     <p>Validate the event flow on a test page before instrumenting a live site. Use the least data you need and exclude test sessions from business reports. For a simple example of a start, action and visible result, use our <a href="/guides/clickable-product-demo-from-screenshots/">three-state demo walkthrough</a>.</p>
+    <h2>Demo analytics checklist for a sales or marketing team</h2><p>Define an eligible view, a deliberate start, a completed workflow and a CTA click separately. Use a fixed date range and the same event definition for each version. Report the numerator and denominator beside each rate. A demo completion is not a conversion unless you independently observe the business outcome.</p>
+    <GuideflowAffiliate sourcePage={canonical} />
     <SourceBlock sources={[demoSources.analytics, demoSources.search]} />
   </ScheduledArticle>
 </BaseLayout>

@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "Mangools: A Weekly Rank-Tracking Routine That Avoids False Alarms";
-const description = "Use a weekly Mangools SERPWatcher routine to distinguish persistent ranking changes from stale observations.";
+const title = "Mangools SERPWatcher: A Weekly SEO Rank Tracking Routine";
+const description = "Build a weekly SEO rank tracking routine with Mangools SERPWatcher and a fixed comparison window.";
 const canonical = '/guides/mangools-weekly-rank-tracking/';
 const product = (await getEntry('products', 'mangools'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for mangools');
@@ -19,6 +19,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>Check the last-updated timestamp before comparing reports. <a href="https://help.mangools.com/en/articles/17450757-how-often-serpwatcher-updates-your-rankings" rel="noopener">Mangools documents weekly SERPWatcher updates on Basic and Premium and daily updates on Agency</a>. Mangools also documents a manual refresh of selected keywords between scheduled updates. Exact availability in your account may differ, so use the date shown for the actual tracking group.</p>
     <p>When a change persists, check three things: which URL ranks, whether related terms moved too, and whether impressions or clicks changed in Search Console. None of those observations alone proves why the ranking moved. Write down a cause only if you can support it, and make one small revision at a time.</p>
     <p>For a small site, a useful weekly report can be four lines: what moved, whether the observation is fresh, what you checked and what you will do next.</p>
+    <h2>Weekly rank tracking checklist</h2><p>Keep a stable keyword set, market and device. Compare the same observation dates and separate missing measurements from genuine position changes. Add Search Console impressions and clicks for the corresponding pages before deciding whether a ranking change matters. Investigate persistent movement, not every daily fluctuation.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>

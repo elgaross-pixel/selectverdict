@@ -174,7 +174,7 @@
     },
     {
       "id": "guideflow-free-plan",
-      "title": "Guideflow Free Plan: What It Includes and When to Upgrade",
+      "title": "Guideflow Pricing: Free Plan Limits and When to Upgrade",
       "source": "scheduled-content/pages/guides/guideflow-free-plan/index.astro",
       "destination": "src/pages/guides/guideflow-free-plan/index.astro",
       "publishAt": "2026-12-03T01:00:00Z",
@@ -184,57 +184,68 @@
     },
     {
       "id": "interactive-demo-vs-video",
-      "title": "Interactive Demo vs. Video Demo: Which Should You Build?",
+      "title": "Interactive Product Demo vs. Product Demo Video: Which Should You Build?",
       "source": "scheduled-content/pages/guides/interactive-demo-vs-video/index.astro",
       "destination": "src/pages/guides/interactive-demo-vs-video/index.astro",
       "publishAt": "2026-12-03T01:00:00Z",
       "bundleId": "guideflow-2026-12-03",
       "status": "queued",
-      "dependencies": ["guideflow-free-plan"]
+      "dependencies": [
+        "guideflow-free-plan"
+      ]
     },
     {
       "id": "interactive-product-demo-script",
-      "title": "Interactive Product Demo Script: A Worked SaaS Sales Example",
+      "title": "Product Demo Script Template: Interactive SaaS Sales Example",
       "source": "scheduled-content/pages/guides/interactive-product-demo-script/index.astro",
       "destination": "src/pages/guides/interactive-product-demo-script/index.astro",
       "publishAt": "2026-12-04T01:00:00Z",
       "bundleId": "guideflow-2026-12-04",
       "status": "queued",
-      "dependencies": ["interactive-demo-vs-video"]
+      "dependencies": [
+        "interactive-demo-vs-video"
+      ]
     },
     {
       "id": "interactive-demo-storyboard-template",
-      "title": "Interactive Product Demo Storyboard Template",
+      "title": "Product Demo Storyboard Template for Interactive Software Demos",
       "source": "scheduled-content/pages/guides/interactive-demo-storyboard-template/index.astro",
       "destination": "src/pages/guides/interactive-demo-storyboard-template/index.astro",
       "publishAt": "2026-12-04T01:00:00Z",
       "bundleId": "guideflow-2026-12-04",
       "status": "queued",
-      "dependencies": ["interactive-product-demo-script"]
+      "dependencies": [
+        "interactive-product-demo-script"
+      ]
     },
     {
       "id": "clickable-product-demo-from-screenshots",
-      "title": "How to Build a Clickable Product Demo From Screenshots",
+      "title": "How to Create an Interactive Product Demo From Screenshots",
       "source": "scheduled-content/pages/guides/clickable-product-demo-from-screenshots/index.astro",
       "destination": "src/pages/guides/clickable-product-demo-from-screenshots/index.astro",
       "publishAt": "2026-12-05T01:00:00Z",
       "bundleId": "guideflow-2026-12-05",
       "status": "queued",
-      "dependencies": ["guideflow-free-plan", "interactive-demo-storyboard-template"]
+      "dependencies": [
+        "guideflow-free-plan",
+        "interactive-demo-storyboard-template"
+      ]
     },
     {
       "id": "interactive-demo-analytics",
-      "title": "Interactive Demo Analytics: How to Measure the Right Outcomes",
+      "title": "Interactive Demo Analytics: Track Starts, Completion and CTA Clicks",
       "source": "scheduled-content/pages/guides/interactive-demo-analytics/index.astro",
       "destination": "src/pages/guides/interactive-demo-analytics/index.astro",
       "publishAt": "2026-12-05T01:00:00Z",
       "bundleId": "guideflow-2026-12-05",
       "status": "queued",
-      "dependencies": ["clickable-product-demo-from-screenshots"]
+      "dependencies": [
+        "clickable-product-demo-from-screenshots"
+      ]
     },
     {
       "id": "systeme-io-welcome-email-troubleshooting",
-      "title": "Systeme.io: How to Debug a Welcome Email That Never Arrived",
+      "title": "Systeme.io Email Not Sending? Troubleshoot Welcome Emails",
       "source": "scheduled-content/pages/guides/systeme-io-welcome-email-troubleshooting/index.astro",
       "destination": "src/pages/guides/systeme-io-welcome-email-troubleshooting/index.astro",
       "publishAt": "2026-12-06T01:00:00Z",
@@ -244,7 +255,7 @@
     },
     {
       "id": "mangools-low-difficulty-keyword-serp-triage",
-      "title": "Mangools: A SERP Triage Method for Low-Difficulty Keywords",
+      "title": "How to Find Low Competition Keywords With Mangools KWFinder",
       "source": "scheduled-content/pages/guides/mangools-low-difficulty-keyword-serp-triage/index.astro",
       "destination": "src/pages/guides/mangools-low-difficulty-keyword-serp-triage/index.astro",
       "publishAt": "2026-12-07T01:00:00Z",
@@ -254,7 +265,7 @@
     },
     {
       "id": "se-ranking-website-audit-priority",
-      "title": "SE Ranking: Which Website Audit Warnings Should You Fix First?",
+      "title": "SE Ranking Website Audit: SEO Audit Checklist and Priorities",
       "source": "scheduled-content/pages/guides/se-ranking-website-audit-priority/index.astro",
       "destination": "src/pages/guides/se-ranking-website-audit-priority/index.astro",
       "publishAt": "2026-12-08T01:00:00Z",
@@ -264,7 +275,7 @@
     },
     {
       "id": "guideflow-safe-demo-sharing",
-      "title": "Guideflow: How to Share a Sales Demo Without Exposing Customer Data",
+      "title": "How to Share an Interactive Product Demo Safely With Guideflow",
       "source": "scheduled-content/pages/guides/guideflow-safe-demo-sharing/index.astro",
       "destination": "src/pages/guides/guideflow-safe-demo-sharing/index.astro",
       "publishAt": "2026-12-09T01:00:00Z",
@@ -274,7 +285,7 @@
     },
     {
       "id": "systeme-io-tag-email-sequence",
-      "title": "Systeme.io: When a Tag Should Start an Email Sequence",
+      "title": "Systeme.io Email Automation: Tags and Welcome Email Sequences",
       "source": "scheduled-content/pages/guides/systeme-io-tag-email-sequence/index.astro",
       "destination": "src/pages/guides/systeme-io-tag-email-sequence/index.astro",
       "publishAt": "2026-12-10T01:00:00Z",
@@ -284,7 +295,7 @@
     },
     {
       "id": "mangools-weekly-rank-tracking",
-      "title": "Mangools: A Weekly Rank-Tracking Routine That Avoids False Alarms",
+      "title": "Mangools SERPWatcher: A Weekly SEO Rank Tracking Routine",
       "source": "scheduled-content/pages/guides/mangools-weekly-rank-tracking/index.astro",
       "destination": "src/pages/guides/mangools-weekly-rank-tracking/index.astro",
       "publishAt": "2026-12-11T01:00:00Z",
@@ -294,7 +305,7 @@
     },
     {
       "id": "se-ranking-wrong-page-ranking",
-      "title": "SE Ranking: How to Investigate the Wrong Page Ranking for a Keyword",
+      "title": "Keyword Cannibalization: Find the Wrong Ranking Page With SE Ranking",
       "source": "scheduled-content/pages/guides/se-ranking-wrong-page-ranking/index.astro",
       "destination": "src/pages/guides/se-ranking-wrong-page-ranking/index.astro",
       "publishAt": "2026-12-12T01:00:00Z",
@@ -304,7 +315,7 @@
     },
     {
       "id": "guideflow-maintain-help-center-demos",
-      "title": "Guideflow: How to Maintain a Help-Center Demo After the UI Changes",
+      "title": "Interactive Product Demos in a Help Center: Guideflow Maintenance",
       "source": "scheduled-content/pages/guides/guideflow-maintain-help-center-demos/index.astro",
       "destination": "src/pages/guides/guideflow-maintain-help-center-demos/index.astro",
       "publishAt": "2026-12-13T01:00:00Z",
@@ -314,7 +325,7 @@
     },
     {
       "id": "systeme-io-creator-migration",
-      "title": "Systeme.io: A Low-Risk Migration Plan for Small Creator Businesses",
+      "title": "Systeme.io Migration: A Sales Funnel and Email Checklist",
       "source": "scheduled-content/pages/guides/systeme-io-creator-migration/index.astro",
       "destination": "src/pages/guides/systeme-io-creator-migration/index.astro",
       "publishAt": "2026-12-14T01:00:00Z",
@@ -324,7 +335,7 @@
     },
     {
       "id": "mangools-editorial-backlink-prospects",
-      "title": "Mangools: Turn Competitor Backlinks Into an Editorial Prospect List",
+      "title": "Competitor Backlink Analysis With Mangools LinkMiner",
       "source": "scheduled-content/pages/guides/mangools-editorial-backlink-prospects/index.astro",
       "destination": "src/pages/guides/mangools-editorial-backlink-prospects/index.astro",
       "publishAt": "2026-12-15T01:00:00Z",
@@ -334,7 +345,7 @@
     },
     {
       "id": "se-ranking-competitor-keyword-gap",
-      "title": "SE Ranking: Validate a Competitor Keyword Gap Before Writing",
+      "title": "Keyword Gap Analysis With SE Ranking: A Competitor Research Checklist",
       "source": "scheduled-content/pages/guides/se-ranking-competitor-keyword-gap/index.astro",
       "destination": "src/pages/guides/se-ranking-competitor-keyword-gap/index.astro",
       "publishAt": "2026-12-16T01:00:00Z",
@@ -344,7 +355,7 @@
     },
     {
       "id": "guideflow-demo-preview-sales-email",
-      "title": "Guideflow: How to Use a Demo Preview in Sales Emails",
+      "title": "Product Demo Video and GIF Previews in Sales Emails: Guideflow",
       "source": "scheduled-content/pages/guides/guideflow-demo-preview-sales-email/index.astro",
       "destination": "src/pages/guides/guideflow-demo-preview-sales-email/index.astro",
       "publishAt": "2026-12-17T01:00:00Z",

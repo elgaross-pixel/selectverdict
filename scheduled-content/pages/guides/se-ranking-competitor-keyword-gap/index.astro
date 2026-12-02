@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "SE Ranking: Validate a Competitor Keyword Gap Before Writing";
-const description = "Test a competitor keyword gap against real search intent before assigning a new article.";
+const title = "Keyword Gap Analysis With SE Ranking: A Competitor Research Checklist";
+const description = "Use SE Ranking for competitor keyword gap analysis and validate search intent before planning content.";
 const canonical = '/guides/se-ranking-competitor-keyword-gap/';
 const product = (await getEntry('products', 'se-ranking'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for se-ranking');
@@ -19,6 +19,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>For each candidate, answer three questions: <strong>Who searches it? What format dominates the results? What can we add that is demonstrably useful?</strong> Then look at your own pages. A missing phrase may belong in an existing comparison rather than in a new article.</p>
     <p>For example, if a competitor ranks for “audit checklist,” inspect whether people want a downloadable checklist, an automated scanner or a beginner explanation. Write only if you can serve the intent. A checked example with before-and-after URLs is a stronger reason to publish than a gap count.</p>
     <p>Pick one article, define what success would look like in Search Console, and check its performance before authorizing a batch.</p>
+    <h2>Keyword gap analysis checklist</h2><p>Record the keyword, competitor URL, estimated search volume, organic difficulty where available, search intent and your existing relevant page. Verify the result format before choosing a new article. A keyword gap that your current page can answer is an optimization candidate, not automatically a reason to publish another URL.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>

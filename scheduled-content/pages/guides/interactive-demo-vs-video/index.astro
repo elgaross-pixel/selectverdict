@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
 import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../../src/components/GuideflowAffiliate.astro';
 import SourceBlock from '../../../../src/components/SourceBlock.astro';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
 import { demoSources } from '../../../../src/lib/demo-editorial-sources';
 
-const title = 'Interactive Demo vs. Video Demo: Which Should You Build?';
-const description = 'Choose between a video, clickable demo, screenshots and a live call by the buyer question you need to answer and the cost to keep it current.';
+const title = "Interactive Product Demo vs. Product Demo Video: Which Should You Build?";
+const description = "Compare interactive product demos and product demo videos by buyer intent, production effort and maintenance cost.";
 const canonical = '/guides/interactive-demo-vs-video/';
 const article = getScheduledArticle(canonical, title, description);
 ---
@@ -43,6 +44,8 @@ const article = getScheduledArticle(canonical, title, description);
       <li>If adding interaction removes that confusion, prototype the click-through. If not, keep the simpler format.</li>
     </ol>
     <p>Keep a text alternative if an image, video, or interactive element is the only place an essential instruction appears. Check keyboard use and reduced screen width before calling the format ready. This is an editorial decision framework, not a claim that either format raises conversion. If your small test suggests a click-through is worth building, our <a href="/guides/guideflow-free-plan/">Guideflow Free plan guide</a> explains what to verify before choosing that tool.</p>
+    <h2>When is a product demo video the better choice?</h2><p>Use a product demo video when the viewer needs to see movement, timing or a continuous workflow. Choose interactive demo software when the buyer needs to explore a particular decision path. Test both with one fictional workflow and the same question; ask viewers to describe the outcome without prompting. Do not assume a format increases sales until the results support it.</p>
+    <GuideflowAffiliate sourcePage={canonical} />
     <SourceBlock sources={[demoSources.writing, demoSources.images]} />
   </ScheduledArticle>
 </BaseLayout>

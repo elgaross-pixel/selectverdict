@@ -6,8 +6,8 @@ import SourceBlock from '../../../../src/components/SourceBlock.astro';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
 import { demoSources, demoSource } from '../../../../src/lib/demo-editorial-sources';
 
-const title = 'How to Build a Clickable Product Demo From Screenshots';
-const description = 'Turn three screenshots into a clickable product walkthrough, with a working example, a privacy checklist, and documented Guideflow steps.';
+const title = "How to Create an Interactive Product Demo From Screenshots";
+const description = "Create an interactive product demo using screenshots, clickable steps, sample data and a documented Guideflow workflow.";
 const canonical = '/guides/clickable-product-demo-from-screenshots/';
 const article = getScheduledArticle(canonical, title, description);
 const alternative = demoSource('Create from uploads', 'https://docs.supademo.com/create/by-method/create-from-uploads', 'Supademo Knowledge Base', 'An alternative documented workflow that can start from existing images or slides.');
@@ -49,6 +49,7 @@ const alternative = demoSource('Create from uploads', 'https://docs.supademo.com
     <h2>Where Guideflow fits</h2>
     <p>Guideflow’s help center documents starting a screenshot capture from its Chrome extension, editing the resulting steps and hotspots, and previewing before sharing. Its public-link and iframe instructions are separate. Those are vendor-documented steps; we have not verified the editor or embed on a Free account. If you already have image files and prefer not to recapture the flow, compare the documented import path of a tool such as Supademo. A simple internal help article may only need linked images and text.</p>
     <p>Try a single sequence before choosing a platform. The <a href="/guides/guideflow-free-plan/">Guideflow Free plan guide</a> explains the limits and the settings to confirm. If more than one person will maintain the walkthrough, use our <a href="/guides/interactive-demo-storyboard-template/">storyboard handoff</a> so the screenshots and instructions can be updated together.</p>
+    <h2>Choosing interactive demo software for this workflow</h2><p>Before adopting a tool, check whether it supports uploaded screenshots, labeled hotspots, preview, ordinary share links and the privacy rules your team requires. For a first test, three screen states are enough. A more complex HTML capture is not necessary if the buyer only needs a guided path through a fixed example.</p>
     <GuideflowAffiliate sourcePage={canonical} />
     <SourceBlock sources={[demoSources.capture, demoSources.preview, demoSources.publicLink, demoSources.embed, demoSources.images, alternative]} />
   </ScheduledArticle>

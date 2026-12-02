@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "Guideflow: How to Use a Demo Preview in Sales Emails";
-const description = "Use a Guideflow GIF or plain-text preview to give sales email recipients a clear reason to open a demo.";
+const title = "Product Demo Video and GIF Previews in Sales Emails: Guideflow";
+const description = "Use a product demo video or GIF preview in a sales email without replacing the essential text or exposing private data.";
 const canonical = '/guides/guideflow-demo-preview-sales-email/';
 const product = (await getEntry('products', 'guideflow'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for guideflow');
@@ -19,6 +19,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>Guideflow <a href="https://docs.guideflow.com/help/sharing-guideflow/export-in-gif-or-video" rel="noopener">documents GIF and video exports</a>. The <a href="https://www.guideflow.com/pricing" rel="noopener">current pricing table</a> lists GIF and video export under Solo, not Free. Confirm access in your workspace before relying on export. If it is unavailable, use a descriptive text link instead. For a preview, use only the few seconds needed to show the workflow and keep the essential instruction in text. If animation fails or is disabled, the first frame and the text should still orient the reader. Avoid private data and unnecessary visual motion.</p>
     <p>Send a test to your own inbox. Check how it looks on a phone, with images blocked and without an account. Confirm that clicking goes to the intended demo, not an editor or login page. If you add campaign identifiers, avoid putting email addresses or other personal data in the URL.</p>
     <p>Treat an email click as interest, not a demo completion or a sale. If the preview adds no clarity, send the plain-text version.</p>
+    <h2>When to use a product demo video preview in email</h2><p>Use a short preview only when it clarifies the action the recipient can explore. Add a descriptive text link that works with images disabled. Test the destination, mobile rendering and access settings in an approved inbox. Report email clicks separately from demo completions and sales.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>

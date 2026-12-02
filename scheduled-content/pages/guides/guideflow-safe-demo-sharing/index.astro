@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "Guideflow: How to Share a Sales Demo Without Exposing Customer Data";
-const description = "Prepare a sanitized demo and verify viewer access before sharing a Guideflow link.";
+const title = "How to Share an Interactive Product Demo Safely With Guideflow";
+const description = "Share an interactive product demo using clean sample data and a viewer-access check before sending a sales demo.";
 const canonical = '/guides/guideflow-safe-demo-sharing/';
 const product = (await getEntry('products', 'guideflow'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for guideflow');
@@ -19,6 +19,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>Guideflow’s <a href="https://docs.guideflow.com/help/sharing-guideflow/how-to-share-your-guideflow" rel="noopener">sharing documentation</a> describes public, custom and embedded sharing options. Choose the least open method that meets the purpose. If your account offers <a href="https://docs.guideflow.com/help/sharing-guideflow/security-settings/link-expiration" rel="noopener">link expiration</a>, confirm what a viewer sees after expiration. A link setting is not a substitute for removing the data itself. Assume that an authorized viewer could still take a screenshot.</p>
     <p>Before emailing anyone, open the exact link as a signed-out viewer. Check the starting screen and every reachable branch. If the content is public, make sure the public label is deliberate. If it should be restricted, try the unauthorized path too.</p>
     <p>If you cannot verify both the captured data and the viewer’s access, send a sanitized static example instead.</p>
+    <h2>Interactive product demo sharing checklist</h2><p>Review every captured state for personal details, customer records, account identifiers and confidential URLs. Open the share link in a logged-out browser using an approved test workspace. Confirm the viewer sees only the intended sample content and that any documented access restrictions work as required.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>

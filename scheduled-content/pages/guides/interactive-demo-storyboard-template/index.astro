@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
 import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../../src/components/GuideflowAffiliate.astro';
 import SourceBlock from '../../../../src/components/SourceBlock.astro';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
 import { demoSources } from '../../../../src/lib/demo-editorial-sources';
 
-const title = 'Interactive Product Demo Storyboard Template';
-const description = 'Copy a storyboard template for capturing a clickable demo, with a worked example, safe test data and acceptance checks for each step.';
+const title = "Product Demo Storyboard Template for Interactive Software Demos";
+const description = "Copy a product demo storyboard template for interactive software walkthroughs, with sample states and acceptance criteria.";
 const canonical = '/guides/interactive-demo-storyboard-template/';
 const article = getScheduledArticle(canonical, title, description);
 const template = `DEMO NAME / VERSION:
@@ -55,6 +56,8 @@ OWNER / WHAT TRIGGERS A RECAPTURE:`;
       <li><strong>Before a release changes the UI:</strong> list screens that depend on the current interface. Update the affected screenshots and their captions together.</li>
     </ul>
     <p>If the factory worker cannot tell whether a frame passes by looking at the storyboard, the acceptance check is still missing. Pair this template with our <a href="/guides/interactive-product-demo-script/">worked script</a> when the buyer-facing wording needs its own review.</p>
+    <h2>From product demo script to storyboard</h2><p>Use a script for the buyer-facing message and a storyboard for the exact screen, click target and expected next state. Add a column for the source capture and its version. This gives the person maintaining the interactive demo a concrete recapture checklist, rather than a generic video-production plan.</p>
+    <GuideflowAffiliate sourcePage={canonical} />
     <SourceBlock sources={[demoSources.images, demoSources.writing]} />
   </ScheduledArticle>
 </BaseLayout>

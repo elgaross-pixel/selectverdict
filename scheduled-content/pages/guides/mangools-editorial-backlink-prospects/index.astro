@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "Mangools: Turn Competitor Backlinks Into an Editorial Prospect List";
-const description = "Turn LinkMiner backlink research into a small, verified list of editorial opportunities.";
+const title = "Competitor Backlink Analysis With Mangools LinkMiner";
+const description = "Use Mangools LinkMiner for competitor backlink analysis and verify relevant editorial link prospects.";
 const canonical = '/guides/mangools-editorial-backlink-prospects/';
 const product = (await getEntry('products', 'mangools'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for mangools');
@@ -19,6 +19,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>Open each referring article. Record where the link appears and what claim or resource it supports. Separate citations to original research from directory listings, boilerplate mentions and links that no longer resolve. You may find that a modest page with a downloadable checklist solves a clear editorial problem, while a competitor’s high-authority domain tells you little about which asset to build.</p>
     <p>Then assign each genuine opportunity a reason a publisher might care: a newer dataset, a better explanation, a useful template or a missing example. If your article cannot provide that value, do not contact the publisher just because they linked to a competitor.</p>
     <p>Keep the list small and source-checked. Link databases can disagree; manual verification is what makes a prospect usable.</p>
+    <h2>Competitor backlink analysis worksheet</h2><p>Record the competitor page, referring page, link destination, reason for citation and verification date. Separate genuine editorial references from directories and boilerplate. Build a useful original asset before outreach; a large backlink count does not establish an opportunity or a likely placement.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>

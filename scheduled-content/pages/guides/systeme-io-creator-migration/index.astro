@@ -5,8 +5,8 @@ import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.
 import MerchantLink from '../../../../src/components/MerchantLink.astro';
 import { getEntry } from 'astro:content';
 import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
-const title = "Systeme.io: A Low-Risk Migration Plan for Small Creator Businesses";
-const description = "Plan a Systeme.io migration around test subscribers, existing customers and a rollback path.";
+const title = "Systeme.io Migration: A Sales Funnel and Email Checklist";
+const description = "Plan a Systeme.io migration for sales funnels, email automation and existing creator customers, with rollback checks.";
 const canonical = '/guides/systeme-io-creator-migration/';
 const product = (await getEntry('products', 'systeme-io'))?.data;
 if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for systeme-io');
@@ -19,6 +19,7 @@ const article = getScheduledArticle(canonical, title, description);
     <p>Build one low-risk path in the new setup: preview page, opt-in, confirmation and one email to a controlled test inbox. If the business sells products, separately test the checkout experience using a safe test method where available; do not charge a real customer simply to check the setup. Keep a copy of the old configuration and decide in advance what would make you roll back.</p>
     <p>Use <a href="https://systeme.io/pricing" rel="noopener">Systeme.io’s plan table</a> to compare your real contact count and required funnel, domain and automation limits. Do not choose a plan based solely on what fits the smallest prototype.</p>
     <p>Move the highest-risk flow last. A good migration is one your existing customers barely notice.</p>
+    <h2>Systeme.io migration checklist</h2><p>Inventory domain routing, funnel URLs, contact permissions, campaigns, checkout and product access. Move a low-risk flow first, verify it with a controlled test contact, and define a rollback trigger before changing a live sales funnel. Keep the old customer-access path available until you have checked the new one.</p>
     <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
     <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
   </ScheduledArticle>
