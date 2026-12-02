@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import SourceBlock from '../../../../src/components/SourceBlock.astro';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+import { demoSources } from '../../../../src/lib/demo-editorial-sources';
+
+const title = 'Interactive Product Demo Storyboard Template';
+const description = 'Copy a storyboard template for capturing a clickable demo, with a worked example, safe test data and acceptance checks for each step.';
+const canonical = '/guides/interactive-demo-storyboard-template/';
+const article = getScheduledArticle(canonical, title, description);
+const template = `DEMO NAME / VERSION:
+VIEWER / QUESTION THEY NEED ANSWERED:
+STARTING STATE AND REQUIRED PERMISSIONS:
+VISIBLE FINISH STATE:
+DRY-RUN DATA OR MOCK WORKSPACE:
+
+REPEAT FOR EACH STEP
+1. Screen to capture (and starting state):
+2. Click target or text-only instruction:
+3. Expected next state / visible proof:
+4. Short caption and text equivalent:
+5. Privacy / device / fallback check:
+
+WHAT THIS DEMO DOES NOT DO:
+WHAT THE VIEWER CAN DO NEXT:
+OWNER / WHAT TRIGGERS A RECAPTURE:`;
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Copyable planning template" publishedAt={article.publishedAt}>
+    <p>A script tells the viewer what is happening. A storyboard tells the builder <strong>which state to capture, which action to wire, and which result must appear next</strong>. Use this template before turning on a recorder. It should let a teammate build or repair the demo without sitting through your explanation.</p>
+
+    <h2>Copy the production template</h2>
+    <p>Paste this into a shared doc or issue. Make one card per state change, not one per product feature. Name screenshots after the state they show: <code>01-reports-unfiltered</code> is easier to check than <code>final-v3</code>.</p>
+    <pre aria-label="Copyable storyboard template">{template}</pre>
+
+    <h2>A filled storyboard card</h2>
+    <dl>
+      <dt><strong>Demo and question</strong></dt><dd>Sample payment report v1. Can an operator narrow the report to failed payments without touching the underlying records?</dd>
+      <dt><strong>Screen state</strong></dt><dd>Reports › Payments, all statuses, with six fictional rows. Date range is preset and visible; no names, tokens, or actual transactions.</dd>
+      <dt><strong>Target and state change</strong></dt><dd>Move from the all-statuses screenshot to the failed-only screenshot through a clearly labeled <em>Apply Failed filter</em> target.</dd>
+      <dt><strong>Visible proof</strong></dt><dd>The target screen shows <em>Status: Failed</em> and two matching sample rows. Showing only a pointer moving is not proof that the state changed.</dd>
+      <dt><strong>Text equivalent</strong></dt><dd>“Set Status to Failed. The sample report now shows two failed payments.”</dd>
+      <dt><strong>Fallback and review owner</strong></dt><dd>A text path gives the same instruction if the hotspot cannot be used. The demo owner recaptures it when the status control or report layout moves.</dd>
+    </dl>
+    <p>Do not describe a click as an export, deletion or other live action if the result is a captured image. Label the simulation, especially if the underlying workflow handles payments, permissions, or personal data.</p>
+
+    <h2>Keep the edge cases outside the critical path</h2>
+    <p>List the important failure conditions beside the storyboard: no matching rows, insufficient permissions, or an outdated UI. Decide which one belongs in the demo. If showing every branch obscures the main question, keep the main path short and link to written troubleshooting instead. The point is not to pretend the edge cases do not exist; it is to give them a clearer home.</p>
+
+    <h2>Acceptance checklist before capture and before sharing</h2>
+    <ul>
+      <li><strong>Before capture:</strong> every promised result has a corresponding end state, the data are synthetic, and sidebars, notifications and browser tabs will not reveal private context.</li>
+      <li><strong>Before sharing:</strong> open the viewer without editor credentials. Verify the start, end and reset path, a narrow screen, keyboard operation and the readable text alternative.</li>
+      <li><strong>Before a release changes the UI:</strong> list screens that depend on the current interface. Update the affected screenshots and their captions together.</li>
+    </ul>
+    <p>If the factory worker cannot tell whether a frame passes by looking at the storyboard, the acceptance check is still missing. Pair this template with our <a href="/guides/interactive-product-demo-script/">worked script</a> when the buyer-facing wording needs its own review.</p>
+    <SourceBlock sources={[demoSources.images, demoSources.writing]} />
+  </ScheduledArticle>
+</BaseLayout>

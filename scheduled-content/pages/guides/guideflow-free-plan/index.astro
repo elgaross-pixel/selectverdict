@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../../src/components/GuideflowAffiliate.astro';
+import SourceBlock from '../../../../src/components/SourceBlock.astro';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+import { demoSources } from '../../../../src/lib/demo-editorial-sources';
+
+const title = 'Guideflow Free Plan: What It Includes and When to Upgrade';
+const description = 'Check the documented Guideflow Free limits, the conflicting seat counts, and what to verify before paying for an interactive demo tool.';
+const canonical = '/guides/guideflow-free-plan/';
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Software buying guide" publishedAt={article.publishedAt}>
+    <p><strong>Verdict:</strong> Guideflow Free is worth evaluating for a single-author, screenshot-based walkthrough if you can accept Guideflow branding. It is not an automatic fit for team production or a campaign that needs a longer reporting window. Check the exact limit that would make you pay before building a library of demos.</p>
+    <p>This is a review of public documentation, checked December 2, 2026. We did not create a demo in a Guideflow account, test plan enforcement, or benchmark its conversion rates. The recommendations below are our judgment, not measured product performance.</p>
+
+    <h2>What the Free plan lists</h2>
+    <div class="scroll-table" role="region" aria-label="Guideflow Free plan limits" tabindex="0">
+      <table>
+        <caption>Public offer and implications for a first pilot</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">What Guideflow lists</th><th scope="col">What to do with it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Price and volume</th><td>$0 with up to five guideflows</td><td>Budget one demo for the pilot. Check how the account counts drafts and duplicates before planning all five.</td></tr>
+          <tr><th scope="row">Capture</th><td>Screenshot and mobile demos appear on the Free table</td><td>Start with a fixed flow. Do not assume HTML capture or a freely explorable sandbox is included.</td></tr>
+          <tr><th scope="row">Viewing</th><td>No listed viewer cap; watermark on Free</td><td>Sending the link widely is different from removing branding or meeting your privacy requirements.</td></tr>
+          <tr><th scope="row">Analytics</th><td>A seven-day analytics window is listed</td><td>Verify the report fields and what remains visible after seven days before relying on it for a longer campaign.</td></tr>
+          <tr><th scope="row">Team members</th><td>One in the pricing table; up to three in the FAQ</td><td>The vendor’s own numbers conflict. Plan around one author and confirm your account allowance before inviting teammates.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The help center says anyone with a public demo link can open it without an account. It also documents embedding through an iframe. We did not verify whether every sharing or embed control is available on Free. Check the actual share panel rather than relying on a help page that covers more than one plan.</p>
+
+    <h2>Run a pilot before paying</h2>
+    <ol>
+      <li><strong>Choose a single outcome.</strong> For example, show how to filter a sample report and reach the export screen. Use test data and make it clear that nothing is sent or exported by the demo.</li>
+      <li><strong>Make a screenshot walkthrough.</strong> Capture the starting state, the action and the result. See whether you can edit a step without recapturing the whole workflow.</li>
+      <li><strong>Open the proposed share link signed out.</strong> Check that the CTA, branding and readable text survive on a phone. If you need an embed, try it on a test page and keep a direct link as a fallback.</li>
+      <li><strong>Review the account limits last.</strong> Check member count, analytics window and usable sharing settings after the demo works. Record the exact limit that would justify an upgrade.</li>
+    </ol>
+
+    <h2>Upgrade for a bottleneck, not for a longer feature list</h2>
+    <p>If customers only need to see where a button lives, a screenshot and a caption can do the job without any new software. If the action depends on timing, movement or narration, a short captioned video may be easier to maintain. And if prospects must try their own data, a guided screenshot path does not replace a product trial or a controlled sandbox.</p>
+    <p>Consider a paid tier only after the free prototype earns its place and you can name the blocker: a missing report, additional publishers, a branding requirement, or a capture mode the team genuinely needs. Verify the current plan, billing interval and seat cost on the pricing page. A feature on a higher-tier public table is not evidence that your team needs it.</p>
+
+    <GuideflowAffiliate sourcePage={canonical} />
+    <p>Still deciding what to build? Start with our <a href="/guides/interactive-demo-vs-video/">demo format comparison</a> before picking a tool.</p>
+    <SourceBlock sources={[demoSources.pricing, demoSources.publicLink, demoSources.embed, demoSources.capture]} />
+  </ScheduledArticle>
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+import { getEntry } from 'astro:content';
+import AffiliateDisclosure from './AffiliateDisclosure.astro';
+import MerchantLink from './MerchantLink.astro';
+
+interface Props { sourcePage: string; }
+const { sourcePage } = Astro.props;
+const product = (await getEntry('products', 'guideflow'))?.data;
+if (product?.status !== 'published' || !product.hasAffiliateRelationship || !product.affiliateUrl) {
+  throw new Error('Guideflow affiliate placement requires a published, configured product record.');
+}
+---
+<div class="guideflow-cta">
+  <AffiliateDisclosure hasRelationship={true} text="SelectVerdict may earn a commission if you buy through the Guideflow link below. This does not determine our editorial conclusions." />
+  <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={sourcePage} affiliate={true} label="Explore Guideflow" /></p>
+</div>

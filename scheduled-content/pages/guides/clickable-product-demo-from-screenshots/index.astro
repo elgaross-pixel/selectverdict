@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../../src/components/GuideflowAffiliate.astro';
+import SourceBlock from '../../../../src/components/SourceBlock.astro';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+import { demoSources, demoSource } from '../../../../src/lib/demo-editorial-sources';
+
+const title = 'How to Build a Clickable Product Demo From Screenshots';
+const description = 'Turn three screenshots into a clickable product walkthrough, with a working example, a privacy checklist, and documented Guideflow steps.';
+const canonical = '/guides/clickable-product-demo-from-screenshots/';
+const article = getScheduledArticle(canonical, title, description);
+const alternative = demoSource('Create from uploads', 'https://docs.supademo.com/create/by-method/create-from-uploads', 'Supademo Knowledge Base', 'An alternative documented workflow that can start from existing images or slides.');
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Build tutorial" publishedAt={article.publishedAt}>
+    <p>To make a clickable product demo, capture the screen <strong>before an action, after the action, and at the final result</strong>. Link the three states with controls people can recognize. Do this with sample data and a text alternative; a demo should not require access to your real product account.</p>
+
+    <h2>Try the three-state example</h2>
+    <p>This is a SelectVerdict mockup made with ordinary page links. It is not a Guideflow embed or a test of the Guideflow editor. The records are fictional, no file is generated, and the controls do not filter real data.</p>
+    <p><a href="#demo-start">Start the sample walkthrough</a></p>
+    <div class="mock-flow" aria-label="Illustrative click-through demo">
+      <section id="demo-start" tabindex="-1" class="article-note mock-step" aria-labelledby="demo-start-title">
+        <h3 id="demo-start-title">1. Reports: all payments</h3>
+        <p><strong>Sample records:</strong> PAY-001 paid · PAY-002 failed · PAY-003 paid</p>
+        <p><a href="#demo-filtered">Apply the Failed status filter</a></p>
+      </section>
+      <section id="demo-filtered" tabindex="-1" class="article-note mock-step" aria-labelledby="demo-filtered-title">
+        <h3 id="demo-filtered-title">2. Reports: filtered results</h3>
+        <p><strong>Status: Failed.</strong> One sample record remains: PAY-002.</p>
+        <p><a href="#demo-result">See the sample export preview</a> · <a href="#demo-start">Back to all payments</a></p>
+      </section>
+      <section id="demo-result" tabindex="-1" class="article-note mock-step" aria-labelledby="demo-result-title">
+        <h3 id="demo-result-title">3. Result: export preview</h3>
+        <p><code>payment_id,status</code><br /><code>PAY-002,failed</code></p>
+        <p><a href="#demo-start">Restart the sample walkthrough</a></p>
+      </section>
+    </div>
+    <p>The result is visible even without the simulated click: the export preview contains only the matching sample row. Use that same rule in a screenshot demo. The reader should not need to infer from a tooltip that the result succeeded.</p>
+
+    <h2>Build your own version from clean captures</h2>
+    <ol>
+      <li><strong>Set up a clean workspace.</strong> Create two or three fictional rows with different outcomes. Remove notifications, private tabs and real values before capture. Do not assume a blur applied to one frame covers the next frame.</li>
+      <li><strong>Capture the sequence.</strong> Frame the initial screen, apply the action in the sample workspace, then capture the visible result. Use a consistent zoom and crop so the viewer can follow the change without relearning the layout.</li>
+      <li><strong>Wire the targets and labels.</strong> Put one primary action on each state. Label it by what it does. Add a way to go back or restart and include numbered instructions as a fallback.</li>
+      <li><strong>Check the actual viewer link.</strong> Open it without editor access, with keyboard only and at a narrow viewport. If you embed the demo, also verify the non-embedded link and check whether the embed requires a privacy notice or consent in your setup.</li>
+    </ol>
+
+    <h2>Where Guideflow fits</h2>
+    <p>Guideflow’s help center documents starting a screenshot capture from its Chrome extension, editing the resulting steps and hotspots, and previewing before sharing. Its public-link and iframe instructions are separate. Those are vendor-documented steps; we have not verified the editor or embed on a Free account. If you already have image files and prefer not to recapture the flow, compare the documented import path of a tool such as Supademo. A simple internal help article may only need linked images and text.</p>
+    <p>Try a single sequence before choosing a platform. The <a href="/guides/guideflow-free-plan/">Guideflow Free plan guide</a> explains the limits and the settings to confirm. If more than one person will maintain the walkthrough, use our <a href="/guides/interactive-demo-storyboard-template/">storyboard handoff</a> so the screenshots and instructions can be updated together.</p>
+    <GuideflowAffiliate sourcePage={canonical} />
+    <SourceBlock sources={[demoSources.capture, demoSources.preview, demoSources.publicLink, demoSources.embed, demoSources.images, alternative]} />
+  </ScheduledArticle>
+</BaseLayout>
+<style>
+  .mock-flow { display: grid; gap: 1rem; }
+  .mock-step { scroll-margin-top: 2rem; }
+  .mock-step:target { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>

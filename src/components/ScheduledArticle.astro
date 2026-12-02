@@ -1,0 +1,37 @@
+---
+import Breadcrumbs from './Breadcrumbs.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  eyebrow: string;
+  publishedAt: string;
+}
+const { title, description, eyebrow, publishedAt } = Astro.props;
+const published = new Intl.DateTimeFormat('en-US', {
+  dateStyle: 'long', timeZone: 'Asia/Tashkent',
+}).format(new Date(publishedAt));
+---
+<Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Software', href: '/software/' }, { label: title }]} />
+<article>
+  <header class="section">
+    <div class="container">
+      <p class="eyebrow">{eyebrow}</p>
+      <h1>{title}</h1>
+      <p class="lede">{description}</p>
+      <p class="meta">By SelectVerdict · Published <time datetime={publishedAt}>{published}</time></p>
+    </div>
+  </header>
+  <div class="narrow prose editorial-body"><slot /></div>
+</article>
+<style>
+  .editorial-body { padding-block: 3rem 5rem; }
+  .editorial-body :global(.scroll-table) { overflow-x: auto; }
+  .editorial-body :global(table) { width: 100%; border-collapse: collapse; }
+  .editorial-body :global(caption) { text-align: left; font-weight: 700; padding-block: .6rem; }
+  .editorial-body :global(th), .editorial-body :global(td) { padding: .65rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+  .editorial-body :global(pre) { white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--surface-muted); }
+  .editorial-body :global(.article-note) { padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--surface-muted); }
+  .editorial-body :global(.article-note > :first-child) { margin-top: 0; }
+  .editorial-body :global(.article-note > :last-child) { margin-bottom: 0; }
+</style>

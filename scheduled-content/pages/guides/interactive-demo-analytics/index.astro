@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import SourceBlock from '../../../../src/components/SourceBlock.astro';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+import { demoSources } from '../../../../src/lib/demo-editorial-sources';
+
+const title = 'Interactive Demo Analytics: How to Measure the Right Outcomes';
+const description = 'Define demo starts, completions and next-step clicks, then calculate useful rates without claiming that clicks caused sales.';
+const canonical = '/guides/interactive-demo-analytics/';
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Measurement guide" publishedAt={article.publishedAt}>
+    <p>Measure a demo in four steps: <strong>eligible page visit → intentional start → reached the result → took the next action</strong>. Decide what each step means before looking at the dashboard. A player loading is not a start, and a CTA click is not a signup or a sale.</p>
+
+    <h2>Pick an event that matches each question</h2>
+    <div class="scroll-table" role="region" aria-label="Demo measurement events and definitions" tabindex="0">
+      <table>
+        <caption>Example event definitions for one page version</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col">Rule</th><th scope="col">Question answered</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Eligible visit</th><td>One session on the page version that offers the demo</td><td>How much relevant exposure did the demo have?</td></tr>
+          <tr><th scope="row">Start</th><td>First intentional action such as pressing Start; not preloading</td><td>Did the visitor choose to try it?</td></tr>
+          <tr><th scope="row">Complete</th><td>First arrival at the predetermined result state</td><td>Did a starter get to the outcome the demo promised?</td></tr>
+          <tr><th scope="row">Next step</th><td>First click on the designated CTA after reaching the result</td><td>Did a finisher choose to continue?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Count each stage once per eligible session, within the same version and date window. Keep pre-finish CTA clicks separate if you offer them. If your tools cannot join stages across an iframe or a new domain, report the counts separately. Do not create a funnel from anonymous totals that may describe different people.</p>
+
+    <h2>Worked example: 100 visits, three different rates</h2>
+    <p>These are fictional numbers, not results from Guideflow or SelectVerdict. Over one week, suppose the same page version has 100 eligible sessions, 30 starts, 12 finishers and 3 finisher CTA clicks.</p>
+    <ul>
+      <li><strong>Start rate:</strong> 30 ÷ 100 = <strong>30%</strong> of eligible visits.</li>
+      <li><strong>Completion rate:</strong> 12 ÷ 30 = <strong>40%</strong> of starters.</li>
+      <li><strong>After-completion CTA rate:</strong> 3 ÷ 12 = <strong>25%</strong> of finishers. Those same three clicks are <strong>3%</strong> of eligible visits.</li>
+    </ul>
+    <p>The 25% and 3% figures answer different questions; neither is a conversion to a paying customer. With such small counts, inspect individual steps and possible friction before calling a change a win. A zero denominator is unavailable, not zero percent.</p>
+
+    <h2>Use the numbers to choose the next fix</h2>
+    <ul>
+      <li><strong>Few starts:</strong> check whether the button is visible and the promised result is specific. A placement problem is not a storyboard problem.</li>
+      <li><strong>Many starts, few finishes:</strong> inspect the first step with a substantial loss, then try a narrower screen and keyboard operation. Look for an unclear action before editing everything.</li>
+      <li><strong>Finishes without next steps:</strong> check that the next action matches the viewer’s intent. “Check permissions” may be more useful than “Book a call.”</li>
+      <li><strong>Clicks without recorded outcomes:</strong> confirm the destination and measurement boundary. A missing signup can mean a tracking gap or an actual drop-off.</li>
+    </ul>
+
+    <h2>Keep search, demo and business reporting separate</h2>
+    <p>Search Console reports activity in Google Search; it does not tell you who finished a demo. Guideflow’s documentation lists views and a completion metric, but describes completion as an average percentage viewed. Do not equate that metric with the share of starters reaching your result unless you have verified the definitions and reporting window. Finally, compare genuine signups, sales or support outcomes in the system that records them. A viewer who chooses to start a demo may already have higher intent, so comparing starters with non-starters does not isolate the demo’s effect.</p>
+    <p>Validate the event flow on a test page before instrumenting a live site. Use the least data you need and exclude test sessions from business reports. For a simple example of a start, action and visible result, use our <a href="/guides/clickable-product-demo-from-screenshots/">three-state demo walkthrough</a>.</p>
+    <SourceBlock sources={[demoSources.analytics, demoSources.search]} />
+  </ScheduledArticle>
+</BaseLayout>
