@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../../src/components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+const title = "SE Ranking: How to Investigate the Wrong Page Ranking for a Keyword";
+const description = "Investigate why an unexpected URL ranks before merging or rewriting pages.";
+const canonical = '/guides/se-ranking-wrong-page-ranking/';
+const product = (await getEntry('products', 'se-ranking'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for se-ranking');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>You intended your comparison page to rank, but the search result shows a shorter how-to guide. That does not automatically mean the pages compete or that one should be deleted.</p>
+    <p><a href="https://help.seranking.com/hc/en-us/articles/30203777895068-What-is-SE-Ranking" rel="noopener">SE Ranking documents rank tracking by location and device</a>. Start with a fixed market and device. Record the ranking URL if your report exposes it, or inspect the result separately. Compare several dates and a handful of closely related queries. The intended and observed URLs should be two distinct fields in your notes.</p>
+    <p>Ask what the searcher wants. A how-to guide might be the right page for “how to track rankings,” while the comparison suits “tool A vs tool B.” Seeing both pages on separate variants is not evidence of a problem. A more persuasive case is repeated switching for the same query, where the two pages serve the same intent and neither earns stable visibility.</p>
+    <p>If the wrong page consistently ranks, check whether internal anchors describe the intended destination, whether both pages duplicate the same core answer and whether the intended page is accessible and indexable. Separate the articles by purpose before considering a merge. Confirm the outcome on later observations rather than declaring victory after one day.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>

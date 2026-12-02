@@ -231,6 +231,126 @@
       "bundleId": "guideflow-2026-12-05",
       "status": "queued",
       "dependencies": ["clickable-product-demo-from-screenshots"]
+    },
+    {
+      "id": "systeme-io-welcome-email-troubleshooting",
+      "title": "Systeme.io: How to Debug a Welcome Email That Never Arrived",
+      "source": "scheduled-content/pages/guides/systeme-io-welcome-email-troubleshooting/index.astro",
+      "destination": "src/pages/guides/systeme-io-welcome-email-troubleshooting/index.astro",
+      "publishAt": "2026-12-06T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-06",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "mangools-low-difficulty-keyword-serp-triage",
+      "title": "Mangools: A SERP Triage Method for Low-Difficulty Keywords",
+      "source": "scheduled-content/pages/guides/mangools-low-difficulty-keyword-serp-triage/index.astro",
+      "destination": "src/pages/guides/mangools-low-difficulty-keyword-serp-triage/index.astro",
+      "publishAt": "2026-12-07T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-07",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "se-ranking-website-audit-priority",
+      "title": "SE Ranking: Which Website Audit Warnings Should You Fix First?",
+      "source": "scheduled-content/pages/guides/se-ranking-website-audit-priority/index.astro",
+      "destination": "src/pages/guides/se-ranking-website-audit-priority/index.astro",
+      "publishAt": "2026-12-08T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-08",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "guideflow-safe-demo-sharing",
+      "title": "Guideflow: How to Share a Sales Demo Without Exposing Customer Data",
+      "source": "scheduled-content/pages/guides/guideflow-safe-demo-sharing/index.astro",
+      "destination": "src/pages/guides/guideflow-safe-demo-sharing/index.astro",
+      "publishAt": "2026-12-09T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-09",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "systeme-io-tag-email-sequence",
+      "title": "Systeme.io: When a Tag Should Start an Email Sequence",
+      "source": "scheduled-content/pages/guides/systeme-io-tag-email-sequence/index.astro",
+      "destination": "src/pages/guides/systeme-io-tag-email-sequence/index.astro",
+      "publishAt": "2026-12-10T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-10",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "mangools-weekly-rank-tracking",
+      "title": "Mangools: A Weekly Rank-Tracking Routine That Avoids False Alarms",
+      "source": "scheduled-content/pages/guides/mangools-weekly-rank-tracking/index.astro",
+      "destination": "src/pages/guides/mangools-weekly-rank-tracking/index.astro",
+      "publishAt": "2026-12-11T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-11",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "se-ranking-wrong-page-ranking",
+      "title": "SE Ranking: How to Investigate the Wrong Page Ranking for a Keyword",
+      "source": "scheduled-content/pages/guides/se-ranking-wrong-page-ranking/index.astro",
+      "destination": "src/pages/guides/se-ranking-wrong-page-ranking/index.astro",
+      "publishAt": "2026-12-12T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-12",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "guideflow-maintain-help-center-demos",
+      "title": "Guideflow: How to Maintain a Help-Center Demo After the UI Changes",
+      "source": "scheduled-content/pages/guides/guideflow-maintain-help-center-demos/index.astro",
+      "destination": "src/pages/guides/guideflow-maintain-help-center-demos/index.astro",
+      "publishAt": "2026-12-13T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-13",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "systeme-io-creator-migration",
+      "title": "Systeme.io: A Low-Risk Migration Plan for Small Creator Businesses",
+      "source": "scheduled-content/pages/guides/systeme-io-creator-migration/index.astro",
+      "destination": "src/pages/guides/systeme-io-creator-migration/index.astro",
+      "publishAt": "2026-12-14T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-14",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "mangools-editorial-backlink-prospects",
+      "title": "Mangools: Turn Competitor Backlinks Into an Editorial Prospect List",
+      "source": "scheduled-content/pages/guides/mangools-editorial-backlink-prospects/index.astro",
+      "destination": "src/pages/guides/mangools-editorial-backlink-prospects/index.astro",
+      "publishAt": "2026-12-15T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-15",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "se-ranking-competitor-keyword-gap",
+      "title": "SE Ranking: Validate a Competitor Keyword Gap Before Writing",
+      "source": "scheduled-content/pages/guides/se-ranking-competitor-keyword-gap/index.astro",
+      "destination": "src/pages/guides/se-ranking-competitor-keyword-gap/index.astro",
+      "publishAt": "2026-12-16T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-16",
+      "status": "queued",
+      "dependencies": []
+    },
+    {
+      "id": "guideflow-demo-preview-sales-email",
+      "title": "Guideflow: How to Use a Demo Preview in Sales Emails",
+      "source": "scheduled-content/pages/guides/guideflow-demo-preview-sales-email/index.astro",
+      "destination": "src/pages/guides/guideflow-demo-preview-sales-email/index.astro",
+      "publishAt": "2026-12-17T01:00:00Z",
+      "bundleId": "affiliate-guides-2026-12-17",
+      "status": "queued",
+      "dependencies": []
     }
   ]
 }

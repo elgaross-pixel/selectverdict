@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../../src/components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+const title = "Systeme.io: A Low-Risk Migration Plan for Small Creator Businesses";
+const description = "Plan a Systeme.io migration around test subscribers, existing customers and a rollback path.";
+const canonical = '/guides/systeme-io-creator-migration/';
+const product = (await getEntry('products', 'systeme-io'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for systeme-io');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>Moving a funnel is easy to underestimate. The public pages are only half the job. The less visible half includes subscriber permissions, unsubscribes, delivery settings, checkout notifications and links people are already using.</p>
+    <p>Start with an inventory: domain, forms, email sequences, audience segments, product delivery and payments. Mark which parts must keep running during the switch. If a course already has paying students, keep their login and delivery path intact while you trial a separate funnel. Do not import contacts unless you have a valid basis to email them, and carry forward suppression or unsubscribe state rather than reviving old addresses.</p>
+    <p>Build one low-risk path in the new setup: preview page, opt-in, confirmation and one email to a controlled test inbox. If the business sells products, separately test the checkout experience using a safe test method where available; do not charge a real customer simply to check the setup. Keep a copy of the old configuration and decide in advance what would make you roll back.</p>
+    <p>Use <a href="https://systeme.io/pricing" rel="noopener">Systeme.io’s plan table</a> to compare your real contact count and required funnel, domain and automation limits. Do not choose a plan based solely on what fits the smallest prototype.</p>
+    <p>Move the highest-risk flow last. A good migration is one your existing customers barely notice.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>

@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../../src/components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+const title = "SE Ranking: Validate a Competitor Keyword Gap Before Writing";
+const description = "Test a competitor keyword gap against real search intent before assigning a new article.";
+const canonical = '/guides/se-ranking-competitor-keyword-gap/';
+const product = (await getEntry('products', 'se-ranking'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for se-ranking');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>A competitor keyword report can reveal topics you missed, but not every missing keyword is a missed customer. Some phrases belong to a different market, a use case you do not serve or a branded page you cannot reasonably replace.</p>
+    <p>SE Ranking <a href="https://help.seranking.com/hc/en-us/articles/30203777895068-What-is-SE-Ranking" rel="noopener">describes competitive research as part of its SEO suite</a>. Use it to form a shortlist, not to set a production target. Compare two sites that serve a similar audience. Record the rival landing page, the reported query and the market. Label tool estimates as estimates; do not transfer the rival’s reported traffic into your forecast.</p>
+    <p>For each candidate, answer three questions: <strong>Who searches it? What format dominates the results? What can we add that is demonstrably useful?</strong> Then look at your own pages. A missing phrase may belong in an existing comparison rather than in a new article.</p>
+    <p>For example, if a competitor ranks for “audit checklist,” inspect whether people want a downloadable checklist, an automated scanner or a beginner explanation. Write only if you can serve the intent. A checked example with before-and-after URLs is a stronger reason to publish than a gap count.</p>
+    <p>Pick one article, define what success would look like in Search Console, and check its performance before authorizing a batch.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>

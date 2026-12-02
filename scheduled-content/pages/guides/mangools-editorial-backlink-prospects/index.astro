@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../../src/components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../../src/components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../../src/components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../../src/lib/scheduled-article';
+const title = "Mangools: Turn Competitor Backlinks Into an Editorial Prospect List";
+const description = "Turn LinkMiner backlink research into a small, verified list of editorial opportunities.";
+const canonical = '/guides/mangools-editorial-backlink-prospects/';
+const product = (await getEntry('products', 'mangools'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for mangools');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>A competitor’s backlink export is a list of leads, not a list of endorsements you can reproduce. The useful question is not “How many links do they have?” but “Why did a real publisher decide this page was worth citing?”</p>
+    <p>Use <a href="https://help.mangools.com/en/articles/17450701-what-mangools-does-and-which-tool-to-use" rel="noopener">Mangools LinkMiner</a> to collect a small sample for two comparable pages. Compare pages that serve similar readers. A homepage, an original research report and a pricing page attract links for different reasons.</p>
+    <p>Open each referring article. Record where the link appears and what claim or resource it supports. Separate citations to original research from directory listings, boilerplate mentions and links that no longer resolve. You may find that a modest page with a downloadable checklist solves a clear editorial problem, while a competitor’s high-authority domain tells you little about which asset to build.</p>
+    <p>Then assign each genuine opportunity a reason a publisher might care: a newer dataset, a better explanation, a useful template or a missing example. If your article cannot provide that value, do not contact the publisher just because they linked to a competitor.</p>
+    <p>Keep the list small and source-checked. Link databases can disagree; manual verification is what makes a prospect usable.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>
