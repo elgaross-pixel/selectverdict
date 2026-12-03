@@ -13,6 +13,13 @@
       "publisher": "SelectVerdict",
       "accessedAt": "2026-09-21",
       "supports": "Observed plan limits, exports, missing results, workflow, cost, and verification gate."
+    },
+    {
+      "title": "Free and Free+ plans explained",
+      "url": "https://help.mangools.com/en/articles/17450714-free-and-free-plans-explained",
+      "publisher": "Mangools",
+      "accessedAt": "2026-12-03",
+      "supports": "Official current distinction between introductory Free+ and continuing Free, documented resource allowances and limited period of rank updates; not a new hands-on test."
     }
   ],
   "methodology": "We ran the same frozen 25 keywords, six SERP queries, tracked domain, reference domains, Google United States, and Desktop settings used for SE Ranking wherever Mangools exposed the control. We stopped at observed account limits and did not substitute data from another service.",
@@ -21,6 +28,13 @@
     "basis": "KWFinder returned 25 of 25 imported rows, SiteProfiler and LinkMiner covered four of four domains, but only three SERP exports were produced and no rank values returned during the verification window."
   },
   "sections": [
+    {
+      "heading": "Is Mangools free? Free vs Free+",
+      "paragraphs": [
+        "Yes. According to the official Mangools help center, checked December 3, 2026, a new account receives Free+ for 10 days and then moves to a continuing Free plan without a card or automatic charge. Our September 21 hands-on results below describe the introductory plan, not the continuing allowance.",
+        "The documented ongoing Free allowance includes five keyword and five SERP lookups daily, two site lookups daily, 1,000 backlink rows per 30 days, and five tracked keywords for one domain. SERPWatcher updates on Free are time-limited: the first 30 days include the introductory period. We did not retest the continuing plan in December; check the official plan details before relying on these limits."
+      ]
+    },
     {
       "heading": "Observed Free+ limits",
       "paragraphs": [
