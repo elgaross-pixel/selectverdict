@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../components/GuideflowAffiliate.astro';
+import SourceBlock from '../../../components/SourceBlock.astro';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+import { demoSources } from '../../../lib/demo-editorial-sources';
+
+const title = "Interactive Product Demo vs. Product Demo Video: Which Should You Build?";
+const description = "Compare interactive product demos and product demo videos by buyer intent, production effort and maintenance cost.";
+const canonical = '/guides/interactive-demo-vs-video/';
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Format decision guide" publishedAt={article.publishedAt}>
+    <p>Use a <strong>video</strong> when watching the action answers the buyer’s question. Use a <strong>clickable demo</strong> when following the path is itself the point. If a buyer only needs the location of a setting, use a screenshot with a caption. If the answer depends on their actual data, use a conversation or a controlled trial.</p>
+    <p>The choice is not about which format is more impressive. It is about what the reader still needs to know after looking at your page. Start by finishing the sentence: <em>After this, a buyer should be able to tell whether they can…</em></p>
+
+    <h2>Four formats, four different jobs</h2>
+    <div class="scroll-table" role="region" aria-label="Product demo format comparison" tabindex="0">
+      <table>
+        <caption>Choose by the question the viewer needs answered</caption>
+        <thead><tr><th scope="col">Reader’s question</th><th scope="col">Start with</th><th scope="col">What it cannot prove</th></tr></thead>
+        <tbody>
+          <tr><td>Where is the export setting?</td><td>One screenshot and a text instruction</td><td>Whether a multi-step workflow is easy to reproduce.</td></tr>
+          <tr><td>How does the timeline respond when I trim a clip?</td><td>A short, captioned screen recording</td><td>Whether this buyer can repeat the action on their own.</td></tr>
+          <tr><td>Can I go from a filter to a useful report without getting lost?</td><td>A clickable, guided path</td><td>Whether the real interface handles every input or permission.</td></tr>
+          <tr><td>Will this integrate with our approval process and data?</td><td>A guided call or a sandbox with predefined test inputs</td><td>Production reliability without a separate test.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>One feature, two honest presentations</h2>
+    <p>Imagine a reporting app that lets a buyer filter failed payments. The video version can show how the table updates, zoom in on the changed results and state what happens when no rows match. The clickable version instead prompts the viewer to choose a status, inspect the new table and reach a sample export screen.</p>
+    <p>Choose the former if the product’s response is hard to explain in a still image. Choose the latter if the unanswered question is whether a busy operator can find the right controls. Neither version proves the same speed or results on real accounts. A clickable replica is an illustration, not an independent product test.</p>
+
+    <h2>Budget for the second version</h2>
+    <p>Count four tasks, not one: capture, edit, accessibility checks and updates. If the product navigation changes weekly, review the most fragile screen before creating a large demo. For a video, decide whether changing one screen means recording the narration again. For click-through, check that old button labels, tap targets and step order still match the product. A pair of up-to-date screenshots can be more useful than a polished experience that shows yesterday’s interface.</p>
+
+    <h2>Make the cheapest test before picking a winner</h2>
+    <ol>
+      <li>Show one short recording or a three-step mockup to someone who has not seen the product.</li>
+      <li>Ask them what the workflow accomplishes and which action they would take next. Record where they guessed or got stuck.</li>
+      <li>If adding interaction removes that confusion, prototype the click-through. If not, keep the simpler format.</li>
+    </ol>
+    <p>Keep a text alternative if an image, video, or interactive element is the only place an essential instruction appears. Check keyboard use and reduced screen width before calling the format ready. This is an editorial decision framework, not a claim that either format raises conversion. If your small test suggests a click-through is worth building, our <a href="/guides/guideflow-free-plan/">Guideflow Free plan guide</a> explains what to verify before choosing that tool.</p>
+    <h2>When is a product demo video the better choice?</h2><p>Use a product demo video when the viewer needs to see movement, timing or a continuous workflow. Choose interactive demo software when the buyer needs to explore a particular decision path. Test both with one fictional workflow and the same question; ask viewers to describe the outcome without prompting. Do not assume a format increases sales until the results support it.</p>
+    <GuideflowAffiliate sourcePage={canonical} />
+    <SourceBlock sources={[demoSources.writing, demoSources.images]} />
+  </ScheduledArticle>
+</BaseLayout>
