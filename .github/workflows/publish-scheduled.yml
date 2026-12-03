@@ -1,6 +1,9 @@
 name: Publish scheduled content
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-scheduled.yml']
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
