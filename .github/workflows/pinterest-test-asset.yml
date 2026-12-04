@@ -12,6 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 -m pip install 'Pillow==12.1.1'
       - name: Render standalone social image
         run: |
           python3 - <<'PY'
