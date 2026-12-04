@@ -103,6 +103,18 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/interactive-product-demo-script/",
+    "title": "Product Demo Script Template: Interactive SaaS Sales Example",
+    "description": "Copy a product demo script template for an interactive SaaS sales demo, with a worked example and follow-up email."
+  },
+  {
+    "type": "Guides",
+    "href": "/guides/interactive-demo-storyboard-template/",
+    "title": "Product Demo Storyboard Template for Interactive Software Demos",
+    "description": "Copy a product demo storyboard template for interactive software walkthroughs, with sample states and acceptance criteria."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/seo-tools-benchmark-1/",
     "title": "SEO Benchmarking Tools: SE Ranking vs. Mangools Hands-On Test",
     "description": "Compare SEO benchmarking tools using 25 frozen keywords, six SERPs, rank tracking and backlinks. See actual coverage, missing results and limitations from our September test."

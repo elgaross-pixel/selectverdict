@@ -203,10 +203,11 @@
       "destination": "src/pages/guides/interactive-product-demo-script/index.astro",
       "publishAt": "2026-12-04T01:00:00Z",
       "bundleId": "guideflow-2026-12-04",
-      "status": "queued",
+      "status": "published",
       "dependencies": [
         "interactive-demo-vs-video"
-      ]
+      ],
+      "publishedAt": "2026-12-04T05:15:38.854Z"
     },
     {
       "id": "interactive-demo-storyboard-template",
@@ -215,10 +216,11 @@
       "destination": "src/pages/guides/interactive-demo-storyboard-template/index.astro",
       "publishAt": "2026-12-04T01:00:00Z",
       "bundleId": "guideflow-2026-12-04",
-      "status": "queued",
+      "status": "published",
       "dependencies": [
         "interactive-product-demo-script"
-      ]
+      ],
+      "publishedAt": "2026-12-04T05:15:38.854Z"
     },
     {
       "id": "clickable-product-demo-from-screenshots",

@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import GuideflowAffiliate from '../../../components/GuideflowAffiliate.astro';
+import SourceBlock from '../../../components/SourceBlock.astro';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+import { demoSources } from '../../../lib/demo-editorial-sources';
+
+const title = "Product Demo Script Template: Interactive SaaS Sales Example";
+const description = "Copy a product demo script template for an interactive SaaS sales demo, with a worked example and follow-up email.";
+const canonical = '/guides/interactive-product-demo-script/';
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Product marketing playbook" publishedAt={article.publishedAt}>
+    <p>Write an interactive sales demo as an answer to <strong>one question from a buyer</strong>. The first screen should say what they will learn. The last should show evidence that the example reached its promised result. The product tour can wait.</p>
+    <p>For instance, a finance lead asks, “Can I pull last month’s failed payments without sending an unfiltered export?” A weak demo starts with the dashboard and points out every tab. A useful demo skips the dashboard and shows the report they asked about. Below is illustrative copy for a fictional reporting product; it is not a claim about any real payment app.</p>
+
+    <h2>Use this five-part script</h2>
+    <div class="scroll-table" role="region" aria-label="Demo script example" tabindex="0">
+      <table>
+        <caption>One example, from the buyer’s question to a sensible next step</caption>
+        <thead><tr><th scope="col">Beat</th><th scope="col">Example text shown to the viewer</th><th scope="col">What the screen must show</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1. Promise</th><td>See how to export only the failed payments from a selected month.</td><td>Reporting screen with a clearly labeled sample workspace.</td></tr>
+          <tr><th scope="row">2. Start</th><td>Open the payment report. The sample dates are already set.</td><td>The report selector and visible sample date range.</td></tr>
+          <tr><th scope="row">3. Act</th><td>Set Status to Failed.</td><td>The actual filter label and the state after selecting it.</td></tr>
+          <tr><th scope="row">4. Show proof</th><td>The table now shows failed rows only. The export preview uses those filters.</td><td>Active filter, matching rows and an example export preview. No real file is generated.</td></tr>
+          <tr><th scope="row">5. Offer a next step</th><td>Need to check roles or data retention? Bring one requirement to the next call.</td><td>One clearly labeled follow-up; no forced signup mid-demo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>If the feature does not actually export filtered results, change the promise. Do not write a caption that hides the gap. The script should describe what the screenshot demonstrates, not what the sales team hopes the product does.</p>
+
+    <h2>Make the demo usable without an explanation</h2>
+    <ul>
+      <li>Match the on-screen name: write “Set <em>Status</em> to <em>Failed</em>,” not “Click the green icon.” Keep reasons out of the button itself.</li>
+      <li>On each step, tell the reader either what to do or what changed. When a result is important, include it in text as well as in the screenshot.</li>
+      <li>Show the outcome before asking for a meeting. If the action is high-stakes or requires a permission, state that limitation where it arises.</li>
+      <li>Delete an explanatory step if a new reader can repeat the task without it. Keep the steps that remove an actual decision or mistake.</li>
+    </ul>
+
+    <h2>Follow-up email you can adapt</h2>
+    <blockquote>
+      <p><strong>Subject:</strong> The filtered payment report we discussed</p>
+      <p>Here’s a short walkthrough of the failed-payment export we discussed. It uses sample data and shows the filters and export preview. It does not test your permissions or integrations. If permissions are the deciding issue, send me the role that should be allowed to run the export and we can test that separately.</p>
+    </blockquote>
+    <p>Before sending, ask a colleague who was not on the call to read the subject and first screen. Can they explain what they will see, and can they find the result without asking you? If they cannot, revise the message or the first screen, not the length of the demo.</p>
+
+    <p>The script is the reader-facing story. Turn it into a capture handoff with the <a href="/guides/interactive-demo-storyboard-template/">interactive demo storyboard template</a>. If the story works just as well as a recording, <a href="/guides/interactive-demo-vs-video/">use the simpler format</a>.</p>
+    <h2>Product demo script template for your next sales call</h2><p>Fill in five fields: buyer question, starting state, action, visible result and next step. For a recording, turn each field into one short spoken line. For a clickable demo, use the same lines as on-screen instructions. Remove any feature that does not help answer the buyer question.</p>
+    <GuideflowAffiliate sourcePage={canonical} />
+    <SourceBlock sources={[demoSources.writing]} />
+  </ScheduledArticle>
+</BaseLayout>
