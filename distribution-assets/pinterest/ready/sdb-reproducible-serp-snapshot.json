@@ -1,0 +1,25 @@
+{
+  "job": {
+    "site": "searchdatabench.com",
+    "slug": "reproducible-serp-snapshot",
+    "title": "SERP API Data Collection: How to Build a Repeatable SERP Snapshot",
+    "headline": "Repeatable SERP snapshots",
+    "subtitle": "A practical collection contract",
+    "points": [
+      "Record query, market and language",
+      "Specify device, endpoint and depth",
+      "Save resolved request and time",
+      "Keep raw and normalized data separate",
+      "Compare only matched observations"
+    ],
+    "pinTitle": "SERP API Collection: A Repeatable Snapshot Checklist",
+    "description": "A useful SERP snapshot needs more than a keyword and country. Record the resolved search configuration, capture time and depth, preserve the raw response where permitted, and compare only matched observations. Our Search Data Bench guide explains the collection contract. The guide contains an affiliate link."
+  },
+  "url": "https://searchdatabench.com/guides/reproducible-serp-snapshot/",
+  "checkedAtUTC": "2026-12-04T06:11:06.211705+00:00",
+  "http": 200,
+  "canonical": "https://searchdatabench.com/guides/reproducible-serp-snapshot/",
+  "h1": "SERP API Data Collection: How to Build a Repeatable SERP Snapshot",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sdb-reproducible-serp-snapshot.png"
+}
