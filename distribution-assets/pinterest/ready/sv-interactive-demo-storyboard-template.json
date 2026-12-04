@@ -1,0 +1,25 @@
+{
+  "job": {
+    "site": "selectverdict.com",
+    "slug": "interactive-demo-storyboard-template",
+    "title": "Product Demo Storyboard Template for Interactive Software Demos",
+    "headline": "Product demo storyboard",
+    "subtitle": "Plan the screen, action and proof",
+    "points": [
+      "Define the buyer question",
+      "Capture the starting state",
+      "Specify the click or instruction",
+      "Show the expected next state",
+      "Check privacy and fallback"
+    ],
+    "pinTitle": "Product Demo Storyboard: 5 Things to Plan Before Capture",
+    "description": "A product demo script tells the viewer what happens. A storyboard tells the builder which screen to capture, what action to wire and which result must appear. Use this five-part checklist and the worked example from our SelectVerdict guide. The guide contains an affiliate link."
+  },
+  "url": "https://selectverdict.com/guides/interactive-demo-storyboard-template/",
+  "checkedAtUTC": "2026-12-04T06:10:17.043438+00:00",
+  "http": 200,
+  "canonical": "https://selectverdict.com/guides/interactive-demo-storyboard-template/",
+  "h1": "Product Demo Storyboard Template for Interactive Software Demos",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sv-interactive-demo-storyboard-template.png"
+}
