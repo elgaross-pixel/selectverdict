@@ -1,0 +1,50 @@
+name: Pinterest pilot artwork
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pinterest-test-asset.yml']
+permissions:
+  contents: write
+jobs:
+  artwork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Render standalone social image
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageDraw, ImageFont
+          out=Path("distribution-assets/pinterest/product-demo-script.png")
+          out.parent.mkdir(parents=True,exist_ok=True)
+          im=Image.new("RGB",(1000,1500),"#F5F2E9")
+          d=ImageDraw.Draw(im)
+          def font(size,bold=False):
+              return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans"+("-Bold" if bold else "")+".ttf",size)
+          def txt(x,y,s,size,color,bold=False):
+              d.text((x,y),s,font=font(size,bold),fill=color)
+          d.rectangle((0,0,1000,505),fill="#174B3A")
+          txt(68,65,"SELECTVERDICT",29,"#D8EBCA",True)
+          txt(68,139,"Product demo",69,"#FFFFFF",True)
+          txt(68,226,"script template",69,"#FFFFFF",True)
+          txt(72,345,"5 steps for a buyer-focused",36,"#D8EBCA")
+          txt(72,396,"interactive SaaS demo",36,"#D8EBCA")
+          steps=[("01","Promise","Answer one buyer question."),("02","Start","Show the relevant starting state."),("03","Act","Demonstrate the exact action."),("04","Show proof","Make the result visible."),("05","Next step","Offer one useful follow-up.")]
+          for i,(n,t,s) in enumerate(steps):
+              y=545+i*155
+              d.rounded_rectangle((65,y,935,y+135),radius=20,fill="#FFFFFF")
+              d.ellipse((88,y+31,160,y+103),fill="#D8EBCA")
+              txt(101,y+49,n,27,"#174B3A",True)
+              txt(187,y+17,t,36,"#174B3A",True)
+              txt(189,y+72,s,28,"#34443D")
+          txt(70,1384,"Full worked example at SelectVerdict.com",35,"#174B3A",True)
+          im.save(out,optimize=True)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- distribution-assets/pinterest/product-demo-script.png
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Add Pinterest pilot graphic outside site source'
+          git push origin HEAD:main
