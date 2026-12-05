@@ -91,6 +91,18 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/clickable-product-demo-from-screenshots/",
+    "title": "How to Create an Interactive Product Demo From Screenshots",
+    "description": "Create an interactive product demo using screenshots, clickable steps, sample data and a documented Guideflow workflow."
+  },
+  {
+    "type": "Guides",
+    "href": "/guides/interactive-demo-analytics/",
+    "title": "Interactive Demo Analytics: Track Starts, Completion and CTA Clicks",
+    "description": "Define demo analytics metrics for interactive product demos, from starts and completion to CTA clicks."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/interactive-demo-vs-video/",
     "title": "Interactive Product Demo vs. Product Demo Video: Which Should You Build?",
     "description": "Compare interactive product demos and product demo videos by buyer intent, production effort and maintenance cost."

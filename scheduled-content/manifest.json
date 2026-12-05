@@ -229,11 +229,12 @@
       "destination": "src/pages/guides/clickable-product-demo-from-screenshots/index.astro",
       "publishAt": "2026-12-05T01:00:00Z",
       "bundleId": "guideflow-2026-12-05",
-      "status": "queued",
+      "status": "published",
       "dependencies": [
         "guideflow-free-plan",
         "interactive-demo-storyboard-template"
-      ]
+      ],
+      "publishedAt": "2026-12-05T03:42:37.015Z"
     },
     {
       "id": "interactive-demo-analytics",
@@ -242,10 +243,11 @@
       "destination": "src/pages/guides/interactive-demo-analytics/index.astro",
       "publishAt": "2026-12-05T01:00:00Z",
       "bundleId": "guideflow-2026-12-05",
-      "status": "queued",
+      "status": "published",
       "dependencies": [
         "clickable-product-demo-from-screenshots"
-      ]
+      ],
+      "publishedAt": "2026-12-05T03:42:37.015Z"
     },
     {
       "id": "systeme-io-welcome-email-troubleshooting",
