@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+const title = "Systeme.io Email Not Sending? Troubleshoot Welcome Emails";
+const description = "Troubleshoot Systeme.io email automation when a welcome email is not sending: forms, contacts, campaigns and delivery.";
+const canonical = '/guides/systeme-io-welcome-email-troubleshooting/';
+const product = (await getEntry('products', 'systeme-io'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for systeme-io');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>A form submission and an email delivery are two different events. When a new subscriber says the welcome email never arrived, resist the temptation to rebuild your funnel. Start with one test submission and follow it through the system.</p>
+    <p>Use an inbox you control and a new test contact. Submit the exact page customers see, not a preview of a similar funnel step. Record the submission time. First check whether the contact appears. If it does not, inspect the form and submission behavior before touching the campaign.</p>
+    <p>If the contact exists, check whether the right automation enrolled it. Systeme.io’s <a href="https://help.systeme.io/article/284-how-to-automate-the-sending-of-a-series-of-emails-campaign" rel="noopener">campaign setup documentation</a> describes selecting a funnel-step subscription as the trigger and subscribing the contact to an email campaign. If you trigger on a tag instead, the guide notes that the tag must be added after the rule is configured. An old contact with an existing tag is therefore a poor substitute for a fresh test.</p>
+    <p>Next check when the first message was supposed to send. If enrollment happened but delivery did not, look at delays, sending status and spam filtering separately. Do not conclude that a contact record proves a message was delivered.</p>
+    <p>Keep a tiny log: <strong>submission → contact record → campaign enrollment → message received</strong>. Fix the first missing step and rerun with a fresh test identity.</p>
+    <h2>Systeme.io email automation troubleshooting checklist</h2><p>Check the form submission, the contact record, campaign enrollment, message timing and delivery outcome in that order. If the contact exists but enrollment does not, investigate the trigger before editing the email content. If enrollment is confirmed, inspect the scheduled message and the recipient inbox. Record each observed result rather than assuming the first missing email proves a platform outage.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>

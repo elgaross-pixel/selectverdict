@@ -133,6 +133,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/systeme-io-welcome-email-troubleshooting/",
+    "title": "Systeme.io Email Not Sending? Troubleshoot Welcome Emails",
+    "description": "Troubleshoot Systeme.io email automation when a welcome email is not sending: forms, contacts, campaigns and delivery."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/systeme-io-free-plan/",
     "title": "Systeme.io Free Plan: Limits, Features & Free vs. Startup (2026)",
     "description": "What does the Systeme.io Free plan include? Compare contacts, funnels, email, course limits and Startup using our dated account test and the latest public pricing information."
