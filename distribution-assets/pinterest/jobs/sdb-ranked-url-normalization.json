@@ -1,0 +1,15 @@
+{
+  "site": "searchdatabench.com",
+  "slug": "ranked-url-normalization",
+  "title": "Rank Tracking: Detect Landing Page Changes and Keyword Cannibalization",
+  "headline": "Did your ranked landing page change?",
+  "subtitle": "Four checks before calling it keyword cannibalization",
+  "points": [
+    "Save the raw URL and capture date",
+    "Remove only known tracking parameters",
+    "Compare redirect targets and canonicals",
+    "Look for repeated switches under the same settings"
+  ],
+  "pinTitle": "Rank Tracking: When a URL Change Signals a Problem",
+  "description": "A URL change in a rank report can come from a tracking parameter, a redirect, or a genuine change in the landing page. Use this checklist to compare URLs under the same search settings before changing your content. Our Search Data Bench guide contains an affiliate link."
+}
