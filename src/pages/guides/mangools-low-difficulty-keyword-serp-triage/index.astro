@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+const title = "How to Find Low Competition Keywords With Mangools KWFinder";
+const description = "Use Mangools KWFinder to find low competition keywords and inspect the SERP before choosing a topic.";
+const canonical = '/guides/mangools-low-difficulty-keyword-serp-triage/';
+const product = (await getEntry('products', 'mangools'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for mangools');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>A low difficulty score can help you decide which results page to inspect. It cannot tell you whether your proposed article answers what searchers want. That distinction becomes important on a small site that can afford to publish only a few pages.</p>
+    <p>Start with a shortlist in KWFinder. Then use SERPChecker to inspect the results for the market you actually serve. <a href="https://help.mangools.com/en/articles/17450701-what-mangools-does-and-which-tool-to-use" rel="noopener">Mangools maps keyword research to KWFinder and results-page analysis to SERPChecker</a>. Record the location, date and query so you can repeat the check.</p>
+    <p>Look at the first results and classify what they deliver: a tool, a product page, a how-to guide or a comparison. If the query is “email sequence template” and the results offer downloadable examples, an opinion piece about email marketing is probably a poor match. A usable template with a worked example might fit better.</p>
+    <p>Then look for a gap you can actually fill. Is there a missing workflow for a particular audience? Can you include a test, example or original table? If not, leave the phrase on the shortlist. Do not treat a proprietary difficulty score as a promise of ranking.</p>
+    <p>Make the decision in one sentence: “We will publish this format for this reader because the existing results leave this question unanswered.” If the sentence is empty, move to the next keyword.</p>
+    <h2>Low competition keywords: what to check beyond keyword difficulty</h2><p>Export a small set of relevant terms from KWFinder. For each, record estimated volume, difficulty, the dominant result format and whether the first page includes content you could credibly improve. Low keyword difficulty is a screening signal, not a guarantee of ranking; advertising competition is not organic SEO difficulty.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>

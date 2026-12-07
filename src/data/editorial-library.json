@@ -97,6 +97,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/mangools-low-difficulty-keyword-serp-triage/",
+    "title": "How to Find Low Competition Keywords With Mangools KWFinder",
+    "description": "Use Mangools KWFinder to find low competition keywords and inspect the SERP before choosing a topic."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/interactive-demo-analytics/",
     "title": "Interactive Demo Analytics: Track Starts, Completion and CTA Clicks",
     "description": "Define demo analytics metrics for interactive product demos, from starts and completion to CTA clicks."

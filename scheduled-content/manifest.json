@@ -267,8 +267,9 @@
       "destination": "src/pages/guides/mangools-low-difficulty-keyword-serp-triage/index.astro",
       "publishAt": "2026-12-07T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-07",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-07T02:43:29.260Z"
     },
     {
       "id": "se-ranking-website-audit-priority",
