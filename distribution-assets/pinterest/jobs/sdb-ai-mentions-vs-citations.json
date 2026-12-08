@@ -1,0 +1,15 @@
+{
+  "site": "searchdatabench.com",
+  "slug": "ai-mentions-vs-citations",
+  "title": "AI Search Visibility: Brand Mentions vs. Citations",
+  "headline": "AI mentions are not citations",
+  "subtitle": "Measure two distinct visibility outcomes",
+  "points": [
+    "Freeze prompt set and collection conditions",
+    "Define brand aliases and owned domains",
+    "Count mentions and first-party citations separately",
+    "Report failed observations explicitly"
+  ],
+  "pinTitle": "AI Search Visibility: Mentions vs. Citations",
+  "description": "A brand mention is not necessarily a citation to your website. Measure both separately with a fixed prompt sample and explicit failure counts. Our Search Data Bench guide includes an affiliate link."
+}
