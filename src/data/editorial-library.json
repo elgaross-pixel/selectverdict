@@ -133,6 +133,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/se-ranking-website-audit-priority/",
+    "title": "SE Ranking Website Audit: SEO Audit Checklist and Priorities",
+    "description": "Use an SEO audit checklist to prioritize SE Ranking website audit findings by affected pages and business risk."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/seo-tools-benchmark-1/",
     "title": "SEO Benchmarking Tools: SE Ranking vs. Mangools Hands-On Test",
     "description": "Compare SEO benchmarking tools using 25 frozen keywords, six SERPs, rank tracking and backlinks. See actual coverage, missing results and limitations from our September test."

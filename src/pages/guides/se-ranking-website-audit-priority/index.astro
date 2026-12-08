@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+const title = "SE Ranking Website Audit: SEO Audit Checklist and Priorities";
+const description = "Use an SEO audit checklist to prioritize SE Ranking website audit findings by affected pages and business risk.";
+const canonical = '/guides/se-ranking-website-audit-priority/';
+const product = (await getEntry('products', 'se-ranking'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for se-ranking');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>An audit report is not a to-do list in severity order. The first job is to find out whether the warning affects a page you want people or search engines to reach.</p>
+    <p>SE Ranking <a href="https://help.seranking.com/hc/en-us/articles/30203777895068-What-is-SE-Ranking" rel="noopener">includes Website Audit among its SEO tools</a>. Start with five URLs: the homepage, two commercially important pages, a category page and an ordinary article. For each, verify what loads, where redirects end, whether indexing is allowed and which URL the canonical identifies. Check the actual response before treating an audit label as a diagnosis.</p>
+    <p>Prioritize problems that stop users or search engines from reaching important content. A broken link in the main navigation can affect every visitor. An intentional redirect from a legacy URL to its replacement may be working as designed. A missing decorative image description is a different decision from missing text for an image that carries critical instructions.</p>
+    <p>Record each issue with an example URL, the intended outcome and a reproducible check. After a fix, inspect the exact affected URL and then rerun the relevant audit. Keep the dated observations separate.</p>
+    <p>Do not chase a perfect score while unresolved issues affect your key pages. A smaller list of fixed, verified defects is worth more than a prettier dashboard.</p>
+    <h2>SEO audit checklist: what to fix first</h2><p>Start with crawl and indexability failures on important URLs, then check canonical and redirect problems, broken links and page-specific issues. Record the affected URLs and a reproducible test for each finding. Prioritize a verified blocker on a commercial page over a large number of minor warnings on pages that do not matter to buyers.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>

@@ -278,8 +278,9 @@
       "destination": "src/pages/guides/se-ranking-website-audit-priority/index.astro",
       "publishAt": "2026-12-08T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-08",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-08T03:40:49.026Z"
     },
     {
       "id": "guideflow-safe-demo-sharing",
