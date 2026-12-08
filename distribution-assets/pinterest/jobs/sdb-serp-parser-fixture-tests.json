@@ -1,0 +1,15 @@
+{
+  "site": "searchdatabench.com",
+  "slug": "serp-parser-fixture-tests",
+  "title": "SERP Parser Testing: Handle New Result Types in SERP API Data",
+  "headline": "Test your SERP parser",
+  "subtitle": "Four fixtures for robust normalization",
+  "points": [
+    "Organic-only results",
+    "Mixed search result types",
+    "An artificial unrecognized type",
+    "An absent optional field"
+  ],
+  "pinTitle": "SERP API Parser: Four Fixture Tests",
+  "description": "Test organic and mixed results, unfamiliar item types, and missing optional fields. Keep unfamiliar items for review and count parsing failures separately from API failures. Our Search Data Bench guide includes an affiliate link."
+}
