@@ -1,0 +1,16 @@
+{
+  "site": "selectverdict.com",
+  "slug": "se-ranking-website-audit-priority",
+  "title": "SE Ranking Website Audit: SEO Audit Checklist and Priorities",
+  "headline": "SEO audit: what to fix first",
+  "subtitle": "Verify the URLs that matter before sorting warnings",
+  "points": [
+    "Start with five representative URLs",
+    "Check where each redirect ends",
+    "Verify indexing directives and canonical URLs",
+    "Fix confirmed blockers on commercial pages first",
+    "Record the affected URL and a reproducible test"
+  ],
+  "pinTitle": "SEO Audit Checklist: Fix Verified Blockers First",
+  "description": "Start with five URLs and verify what loads, where redirects end, whether indexing is allowed and which canonical is set. Fix confirmed blockers on important pages before sorting minor warnings. Our SelectVerdict guide includes a checklist and an affiliate link."
+}
