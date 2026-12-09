@@ -1,0 +1,25 @@
+{
+  "job": {
+    "site": "searchdatabench.com",
+    "slug": "keyword-seasonality-monthly-series",
+    "title": "Keyword Seasonality: How to Analyze Monthly Search Volume",
+    "headline": "Is keyword demand seasonal?",
+    "subtitle": "Compare the same complete month year over year",
+    "points": [
+      "Use a fixed keyword and market",
+      "Check which months the API returned",
+      "Leave missing months blank",
+      "Compare the same complete month last year",
+      "Cross-check with Search Console impressions"
+    ],
+    "pinTitle": "Keyword Seasonality: A Monthly Search Volume Checklist",
+    "description": "A recent spike can still be below last year\u2019s seasonal peak. Compare the latest complete month with the same month last year, keep missing months separate from zeros, and cross-check with Search Console impressions. Our Search Data Bench guide contains an affiliate link."
+  },
+  "url": "https://searchdatabench.com/guides/keyword-seasonality-monthly-series/",
+  "checkedAtUTC": "2026-12-09T04:34:30.366556+00:00",
+  "http": 200,
+  "canonical": "https://searchdatabench.com/guides/keyword-seasonality-monthly-series/",
+  "h1": "Keyword Seasonality: How to Analyze Monthly Search Volume",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sdb-keyword-seasonality-monthly-series.png"
+}
