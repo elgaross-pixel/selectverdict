@@ -103,6 +103,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/guideflow-safe-demo-sharing/",
+    "title": "How to Share an Interactive Product Demo Safely With Guideflow",
+    "description": "Share an interactive product demo using clean sample data and a viewer-access check before sending a sales demo."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/interactive-demo-analytics/",
     "title": "Interactive Demo Analytics: Track Starts, Completion and CTA Clicks",
     "description": "Define demo analytics metrics for interactive product demos, from starts and completion to CTA clicks."

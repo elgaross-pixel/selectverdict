@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+const title = "How to Share an Interactive Product Demo Safely With Guideflow";
+const description = "Share an interactive product demo using clean sample data and a viewer-access check before sending a sales demo.";
+const canonical = '/guides/guideflow-safe-demo-sharing/';
+const product = (await getEntry('products', 'guideflow'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for guideflow');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>The safest screen recording starts with a clean demo environment. Blurring something after capture is useful only if you have first spotted every place it appears.</p>
+    <p>Before opening a capture tool, switch to a sandbox with fictional names, harmless account identifiers and example activity. Check the browser address bar, recent-item lists, notifications, second tabs and export previews. Use an account that cannot access live customer records. Recheck the final viewer output, not just the editor.</p>
+    <p>Guideflow’s <a href="https://docs.guideflow.com/help/sharing-guideflow/how-to-share-your-guideflow" rel="noopener">sharing documentation</a> describes public, custom and embedded sharing options. Choose the least open method that meets the purpose. If your account offers <a href="https://docs.guideflow.com/help/sharing-guideflow/security-settings/link-expiration" rel="noopener">link expiration</a>, confirm what a viewer sees after expiration. A link setting is not a substitute for removing the data itself. Assume that an authorized viewer could still take a screenshot.</p>
+    <p>Before emailing anyone, open the exact link as a signed-out viewer. Check the starting screen and every reachable branch. If the content is public, make sure the public label is deliberate. If it should be restricted, try the unauthorized path too.</p>
+    <p>If you cannot verify both the captured data and the viewer’s access, send a sanitized static example instead.</p>
+    <h2>Interactive product demo sharing checklist</h2><p>Review every captured state for personal details, customer records, account identifiers and confidential URLs. Open the share link in a logged-out browser using an approved test workspace. Confirm the viewer sees only the intended sample content and that any documented access restrictions work as required.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>
