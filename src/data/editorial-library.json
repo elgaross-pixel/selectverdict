@@ -151,6 +151,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/systeme-io-tag-email-sequence/",
+    "title": "Systeme.io Email Automation: Tags and Welcome Email Sequences",
+    "description": "Set up a Systeme.io email automation plan using tags and campaign enrollment with duplicate-trigger tests."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/systeme-io-welcome-email-troubleshooting/",
     "title": "Systeme.io Email Not Sending? Troubleshoot Welcome Emails",
     "description": "Troubleshoot Systeme.io email automation when a welcome email is not sending: forms, contacts, campaigns and delivery."

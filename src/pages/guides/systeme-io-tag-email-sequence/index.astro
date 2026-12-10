@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScheduledArticle from '../../../components/ScheduledArticle.astro';
+import AffiliateDisclosure from '../../../components/AffiliateDisclosure.astro';
+import MerchantLink from '../../../components/MerchantLink.astro';
+import { getEntry } from 'astro:content';
+import { getScheduledArticle } from '../../../lib/scheduled-article';
+const title = "Systeme.io Email Automation: Tags and Welcome Email Sequences";
+const description = "Set up a Systeme.io email automation plan using tags and campaign enrollment with duplicate-trigger tests.";
+const canonical = '/guides/systeme-io-tag-email-sequence/';
+const product = (await getEntry('products', 'systeme-io'))?.data;
+if (!product?.hasAffiliateRelationship || !product.affiliateUrl) throw new Error('Missing affiliate configuration for systeme-io');
+const article = getScheduledArticle(canonical, title, description);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={article.schema}>
+  <ScheduledArticle title={title} description={description} eyebrow="Practical software guide" publishedAt={article.publishedAt}>
+    <p>A tag can describe a person, record an action or trigger a workflow. Trouble starts when one label does all three jobs. A tag called “newsletter” does not tell a future teammate whether someone asked for updates, downloaded a guide, or already received a campaign.</p>
+    <p>For a small creator business, start by writing three sentences: “This contact requested the workbook,” “This contact is interested in the course,” and “This contact already received the welcome sequence.” Decide which sentence describes an event and which describes a state. Start the welcome sequence from the event. Use the state to decide whether a later email is relevant.</p>
+    <p>Systeme.io <a href="https://help.systeme.io/article/284-how-to-automate-the-sending-of-a-series-of-emails-campaign" rel="noopener">documents campaign enrollment from funnel-form subscriptions and tag changes</a>. If your only entry is one opt-in form, a direct trigger can be simpler. If several forms genuinely lead into the same sequence, a shared tag may make sense. Neither choice removes the need to test duplicates.</p>
+    <p>Before launch, try a fresh opt-in, a repeat opt-in and a contact already in your list. Write down which messages each should receive. Verify the actual behavior in your account instead of assuming that resubmitting a form or applying a tag twice behaves the way you expect.</p>
+    <p>If you cannot explain a tag’s meaning in one sentence, rename it before building another automation.</p>
+    <h2>When should a tag start an email sequence?</h2><p>Use a direct form trigger for one isolated welcome sequence and consider a shared tag when several genuine entry points need the same campaign. Test a new contact, an existing contact and a repeated action. Record the intended enrollment and the observed enrollment separately; do not assume tags prevent duplicate messages.</p>
+    <AffiliateDisclosure hasRelationship={true} text={`SelectVerdict may earn a commission if you buy through the ${product.name} link below.`} />
+    <p><MerchantLink href={product.affiliateUrl} merchant={product.slug} product={product.slug} sourcePage={canonical} affiliate={true} label={`Explore ${product.name}`} /></p>
+  </ScheduledArticle>
+</BaseLayout>
