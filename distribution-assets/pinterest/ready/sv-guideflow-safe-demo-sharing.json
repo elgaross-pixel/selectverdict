@@ -1,0 +1,25 @@
+{
+  "job": {
+    "site": "selectverdict.com",
+    "slug": "guideflow-safe-demo-sharing",
+    "title": "How to Share an Interactive Product Demo Safely With Guideflow",
+    "headline": "Check your demo before sharing",
+    "subtitle": "Test the exact link as a signed-out viewer",
+    "points": [
+      "Capture in a sandbox with fictional data",
+      "Check tabs, notifications and export previews",
+      "Choose the least open sharing option that fits",
+      "Test every reachable branch as a signed-out viewer",
+      "Use a sanitized static example if checks fail"
+    ],
+    "pinTitle": "Interactive Demo Sharing: A Pre-Send Checklist",
+    "description": "Capture with fictional data, then open the exact share link as a signed-out viewer. Check every reachable branch and verify any access restrictions. If either check fails, share a sanitized static example. Our SelectVerdict guide contains an affiliate link."
+  },
+  "url": "https://selectverdict.com/guides/guideflow-safe-demo-sharing/",
+  "checkedAtUTC": "2026-12-10T04:27:13.598651+00:00",
+  "http": 200,
+  "canonical": "https://selectverdict.com/guides/guideflow-safe-demo-sharing/",
+  "h1": "How to Share an Interactive Product Demo Safely With Guideflow",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sv-guideflow-safe-demo-sharing.png"
+}
