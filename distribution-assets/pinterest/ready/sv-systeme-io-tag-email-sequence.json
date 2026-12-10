@@ -1,0 +1,24 @@
+{
+  "job": {
+    "site": "selectverdict.com",
+    "slug": "systeme-io-tag-email-sequence",
+    "title": "Systeme.io Email Automation: Tags and Welcome Email Sequences",
+    "headline": "Email automation without confusion",
+    "subtitle": "Define tags and test campaign enrollment",
+    "points": [
+      "Separate contact states from trigger events",
+      "Use a direct trigger for one opt-in form",
+      "Consider a shared tag for several entry points",
+      "Test fresh, existing and repeat opt-ins"
+    ],
+    "pinTitle": "Systeme.io Email Automation: Test Your Welcome Sequence",
+    "description": "Separate contact states from trigger events. Choose a direct form trigger or a shared tag as appropriate, then test fresh, existing and repeat opt-ins. Our SelectVerdict guide includes an affiliate link."
+  },
+  "url": "https://selectverdict.com/guides/systeme-io-tag-email-sequence/",
+  "checkedAtUTC": "2026-12-10T07:43:27.629429+00:00",
+  "http": 200,
+  "canonical": "https://selectverdict.com/guides/systeme-io-tag-email-sequence/",
+  "h1": "Systeme.io Email Automation: Tags and Welcome Email Sequences",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sv-systeme-io-tag-email-sequence.png"
+}
