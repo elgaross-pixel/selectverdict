@@ -1,0 +1,15 @@
+{
+  "site": "searchdatabench.com",
+  "slug": "keyword-api-missing-data",
+  "title": "Keyword Search Volume API: Zero vs. Missing Data",
+  "headline": "Zero volume or missing data?",
+  "subtitle": "Record coverage before averaging keyword volumes",
+  "points": [
+    "Store response status separately from volume",
+    "Use zero only when the provider returns zero",
+    "Keep missing, failed and unrequested rows distinct",
+    "Count observed rows before comparing averages"
+  ],
+  "pinTitle": "Keyword Search Volume: When Zero Really Means Zero",
+  "description": "Use zero only when your keyword API actually returns zero. Keep missing and failed observations separate, then report how many requested keywords had numeric results before comparing averages. Our Search Data Bench guide includes an example and an affiliate link."
+}
