@@ -311,8 +311,9 @@
       "destination": "src/pages/guides/mangools-weekly-rank-tracking/index.astro",
       "publishAt": "2026-12-11T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-11",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-11T12:10:07.868Z"
     },
     {
       "id": "se-ranking-wrong-page-ranking",
