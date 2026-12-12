@@ -127,6 +127,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/se-ranking-wrong-page-ranking/",
+    "title": "Keyword Cannibalization: Find the Wrong Ranking Page With SE Ranking",
+    "description": "Investigate possible keyword cannibalization with SE Ranking before merging or rewriting pages."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/mangools-weekly-rank-tracking/",
     "title": "Mangools SERPWatcher: A Weekly SEO Rank Tracking Routine",
     "description": "Build a weekly SEO rank tracking routine with Mangools SERPWatcher and a fixed comparison window."

@@ -322,8 +322,9 @@
       "destination": "src/pages/guides/se-ranking-wrong-page-ranking/index.astro",
       "publishAt": "2026-12-12T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-12",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-12T05:41:59.135Z"
     },
     {
       "id": "guideflow-maintain-help-center-demos",
