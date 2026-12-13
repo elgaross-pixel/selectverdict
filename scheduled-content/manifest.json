@@ -333,8 +333,9 @@
       "destination": "src/pages/guides/guideflow-maintain-help-center-demos/index.astro",
       "publishAt": "2026-12-13T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-13",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-13T10:06:36.362Z"
     },
     {
       "id": "systeme-io-creator-migration",
