@@ -1,0 +1,24 @@
+{
+  "job": {
+    "site": "searchdatabench.com",
+    "slug": "rank-tracking-coverage",
+    "title": "Rank Tracking API: Measure Coverage Before Accuracy",
+    "headline": "Rank tracking API coverage",
+    "subtitle": "How many of 20 keywords returned a result?",
+    "points": [
+      "12 keywords had a ranking",
+      "5 returned \u201cnot found\u201d within the search depth",
+      "3 observations were missing",
+      "17 of 20 checks returned a result"
+    ],
+    "pinTitle": "Rank Tracking API Coverage: Why 12 Rankings Can Mean 17 Results",
+    "description": "In this example, 12 rankings plus 5 explicit \u201cnot found\u201d results give you 17 responses for 20 keywords. Keep the 3 missing checks separate. Compare the same keywords, market and device across dates. Our Search Data Bench guide includes an affiliate link. We may earn a commission."
+  },
+  "url": "https://searchdatabench.com/guides/rank-tracking-coverage/",
+  "checkedAtUTC": "2026-12-13T04:29:31.166907+00:00",
+  "http": 200,
+  "canonical": "https://searchdatabench.com/guides/rank-tracking-coverage/",
+  "h1": "Rank Tracking API: Measure Coverage Before Accuracy",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sdb-rank-tracking-coverage.png"
+}
