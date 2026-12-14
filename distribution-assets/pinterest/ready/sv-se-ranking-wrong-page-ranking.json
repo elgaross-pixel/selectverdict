@@ -1,0 +1,24 @@
+{
+  "job": {
+    "site": "selectverdict.com",
+    "slug": "se-ranking-wrong-page-ranking",
+    "title": "Keyword Cannibalization: Find the Wrong Ranking Page With SE Ranking",
+    "headline": "Is the wrong page ranking?",
+    "subtitle": "Check for keyword cannibalization before merging pages",
+    "points": [
+      "Keep the query, market and device fixed",
+      "Log the expected URL and the ranking URL",
+      "Look for repeated switches across dates",
+      "Check whether both pages answer the same question"
+    ],
+    "pinTitle": "Keyword Cannibalization: 4 Checks Before Merging Pages",
+    "description": "A how-to guide and a comparison page can rank for different searches. If they keep swapping for the same query, check whether they serve the same intent and review your internal links before merging. Our SelectVerdict guide includes an SE Ranking affiliate link. We may earn a commission."
+  },
+  "url": "https://selectverdict.com/guides/se-ranking-wrong-page-ranking/",
+  "checkedAtUTC": "2026-12-14T04:33:04.745293+00:00",
+  "http": 200,
+  "canonical": "https://selectverdict.com/guides/se-ranking-wrong-page-ranking/",
+  "h1": "Keyword Cannibalization: Find the Wrong Ranking Page With SE Ranking",
+  "inSitemap": true,
+  "image": "distribution-assets/pinterest/ready/sv-se-ranking-wrong-page-ranking.png"
+}
