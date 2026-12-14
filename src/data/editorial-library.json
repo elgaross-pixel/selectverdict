@@ -187,6 +187,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/systeme-io-creator-migration/",
+    "title": "Systeme.io Migration: A Sales Funnel and Email Checklist",
+    "description": "Plan a Systeme.io migration for sales funnels, email automation and existing creator customers, with rollback checks."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/systeme-io-tutorial/",
     "title": "Systeme.io Tutorial: Build Your First Working Funnel",
     "description": "A focused Systeme.io tutorial: create a lead funnel, publish it, submit a test contact, verify the lead in Contacts and add automation."
