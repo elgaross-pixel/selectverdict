@@ -5,8 +5,9 @@ on:
     branches: [main]
     paths: ['.github/workflows/publish-scheduled.yml']
   schedule:
-    # Refresh the schedule actor and stagger the two publishers.
-    - cron: '23 * * * *'
+    # 06:00 Asia/Tashkent. Retry at 06:17 and 06:43, then hourly.
+    - cron: '0,17,43 1 * * *'
+    - cron: '23 0,2-23 * * *'
   workflow_dispatch:
     inputs:
       now:
