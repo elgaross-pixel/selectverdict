@@ -355,8 +355,9 @@
       "destination": "src/pages/guides/mangools-editorial-backlink-prospects/index.astro",
       "publishAt": "2026-12-15T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-15",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-15T04:53:48.903Z"
     },
     {
       "id": "se-ranking-competitor-keyword-gap",
