@@ -1,0 +1,15 @@
+{
+  "site": "searchdatabench.com",
+  "slug": "backlink-count-disagreement",
+  "title": "Backlink Analysis: Why Backlink API Counts Disagree",
+  "headline": "Why do backlink counts disagree?",
+  "subtitle": "Check what each tool counts before comparing totals",
+  "points": [
+    "Use the same URL, subdomain or root domain",
+    "Match collection dates and live link filters",
+    "Separate links from unique referring domains",
+    "Check links that only one tool reports"
+  ],
+  "pinTitle": "Why Backlink Counts Differ Across SEO Tools: 4 Checks",
+  "description": "One tool may count every link while another counts unique referring domains. Match the scope and date, then open a few source pages and check the links and destinations. Mark inaccessible pages as unverified. Our Search Data Bench guide contains an affiliate link to SE Ranking. We may earn a commission."
+}
