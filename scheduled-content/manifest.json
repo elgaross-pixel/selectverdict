@@ -366,8 +366,9 @@
       "destination": "src/pages/guides/se-ranking-competitor-keyword-gap/index.astro",
       "publishAt": "2026-12-16T01:00:00Z",
       "bundleId": "affiliate-guides-2026-12-16",
-      "status": "queued",
-      "dependencies": []
+      "status": "published",
+      "dependencies": [],
+      "publishedAt": "2026-12-16T01:03:27.387Z"
     },
     {
       "id": "guideflow-demo-preview-sales-email",
