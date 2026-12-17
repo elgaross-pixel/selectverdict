@@ -169,6 +169,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/guideflow-demo-preview-sales-email/",
+    "title": "Product Demo Video and GIF Previews in Sales Emails: Guideflow",
+    "description": "Use a product demo video or GIF preview in a sales email without replacing the essential text or exposing private data."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/se-ranking-website-audit-priority/",
     "title": "SE Ranking Website Audit: SEO Audit Checklist and Priorities",
     "description": "Use an SEO audit checklist to prioritize SE Ranking website audit findings by affected pages and business risk."
