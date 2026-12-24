@@ -382,24 +382,66 @@
       "publishedAt": "2026-12-17T01:01:59.268Z"
     },
     {
-      "id": "systeme-io-contact-export",
-      "title": "How to Export Systeme.io Contacts: CSV Backup Checklist",
-      "source": "scheduled-content/pages/guides/systeme-io-contact-export/index.astro",
-      "destination": "src/pages/guides/systeme-io-contact-export/index.astro",
+      "id": "rank-tracking-software",
+      "title": "Rank Tracking Software: How to Choose for SEO Reporting",
+      "source": "scheduled-content/pages/guides/rank-tracking-software/index.astro",
+      "destination": "src/pages/guides/rank-tracking-software/index.astro",
       "publishAt": "2026-12-25T01:00:00Z",
       "bundleId": "editorial-2026-12-25",
       "status": "queued",
-      "dependencies": []
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "rank tracking software",
+        "volume": 4400,
+        "cpc": 14.04,
+        "adsCompetition": "LOW",
+        "organicDifficulty": null,
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "commercial",
+        "intentSource": "editorial assessment",
+        "commercial": "SE Ranking and Mangools affiliate referrals; buyers evaluating software; no revenue forecast.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Generic tool-selection query, distinct from the existing Mangools weekly operating routine, SE Ranking troubleshooting guide and broad SEO tools category.",
+        "checkedRoutes": [
+          "/guides/mangools-weekly-rank-tracking/",
+          "/guides/se-ranking-wrong-page-ranking/",
+          "/categories/seo-tools/",
+          "/compare/se-ranking-vs-mangools/"
+        ]
+      }
     },
     {
-      "id": "se-ranking-rank-tracker-location-device",
-      "title": "SE Ranking Rank Tracker: Set Location and Device Correctly",
-      "source": "scheduled-content/pages/guides/se-ranking-rank-tracker-location-device/index.astro",
-      "destination": "src/pages/guides/se-ranking-rank-tracker-location-device/index.astro",
+      "id": "sales-demo-software",
+      "title": "Sales Demo Software: How to Choose for B2B SaaS",
+      "source": "scheduled-content/pages/guides/sales-demo-software/index.astro",
+      "destination": "src/pages/guides/sales-demo-software/index.astro",
       "publishAt": "2026-12-26T01:00:00Z",
       "bundleId": "editorial-2026-12-26",
       "status": "queued",
-      "dependencies": []
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "sales demo software",
+        "volume": 90,
+        "cpc": null,
+        "adsCompetition": "LOW",
+        "organicDifficulty": null,
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "commercial",
+        "intentSource": "editorial assessment",
+        "commercial": "Guideflow affiliate referral from B2B buyers evaluating demo automation; no conversion claim.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Buyer selection across demo formats and team procurement, not existing how-to production, script, analytics or single-vendor free-plan guides.",
+        "checkedRoutes": [
+          "/guides/interactive-demo-vs-video/",
+          "/guides/interactive-product-demo-script/",
+          "/guides/guideflow-free-plan/",
+          "/guides/interactive-demo-analytics/"
+        ]
+      }
     }
   ]
 }
