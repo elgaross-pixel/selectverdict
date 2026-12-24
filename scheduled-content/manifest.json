@@ -442,6 +442,161 @@
           "/guides/interactive-demo-analytics/"
         ]
       }
+    },
+    {
+      "id": "google-ads-keyword-planner",
+      "title": "Google Ads Keyword Planner for SEO: What the Numbers Really Mean",
+      "source": "scheduled-content/pages/guides/google-ads-keyword-planner/index.astro",
+      "destination": "src/pages/guides/google-ads-keyword-planner/index.astro",
+      "publishAt": "2026-12-27T01:00:00Z",
+      "bundleId": "editorial-2026-12-27",
+      "status": "queued",
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "google ads keyword planner",
+        "volume": 6600,
+        "cpc": 24.85,
+        "adsCompetition": "MEDIUM",
+        "organicDifficulty": 22,
+        "sourceGroup": "mangools",
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "commercial",
+        "intentSource": "DataForSEO",
+        "commercial": "Verified Mangools affiliate destination relevant to readers evaluating this workflow; no sales forecast.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Specific Google Ads tool workflow and metric interpretation, not generic software selection or a KWFinder low-competition tutorial.",
+        "checkedRoutes": [
+          "/categories/seo-tools/",
+          "/guides/mangools-low-difficulty-keyword-serp-triage/"
+        ]
+      }
+    },
+    {
+      "id": "keyword-research-tools",
+      "title": "Keyword Research Tools: Compare Discovery, Difficulty and Workflow",
+      "source": "scheduled-content/pages/guides/keyword-research-tools/index.astro",
+      "destination": "src/pages/guides/keyword-research-tools/index.astro",
+      "publishAt": "2026-12-28T01:00:00Z",
+      "bundleId": "editorial-2026-12-28",
+      "status": "queued",
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "keyword research tools",
+        "volume": 3600,
+        "cpc": 16.05,
+        "adsCompetition": "LOW",
+        "organicDifficulty": null,
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "commercial",
+        "intentSource": "editorial assessment",
+        "commercial": "Verified Mangools affiliate destination relevant to readers evaluating this workflow; no sales forecast.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Cross-tool purchasing decision focused on keyword discovery and capacity rather than full-suite comparison or individual operating guides.",
+        "checkedRoutes": [
+          "/categories/seo-tools/",
+          "/guides/mangools-low-difficulty-keyword-serp-triage/",
+          "/guides/se-ranking-competitor-keyword-gap/",
+          "/compare/se-ranking-vs-mangools/"
+        ]
+      }
+    },
+    {
+      "id": "seo-audit-tools",
+      "title": "SEO Audit Tools: How to Choose a Crawler and Verify Its Findings",
+      "source": "scheduled-content/pages/guides/seo-audit-tools/index.astro",
+      "destination": "src/pages/guides/seo-audit-tools/index.astro",
+      "publishAt": "2026-12-29T01:00:00Z",
+      "bundleId": "editorial-2026-12-29",
+      "status": "queued",
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "seo audit tools",
+        "volume": 1600,
+        "cpc": 28,
+        "adsCompetition": "LOW",
+        "organicDifficulty": 81,
+        "sourceGroup": "mangools",
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "commercial",
+        "intentSource": "DataForSEO",
+        "commercial": "Verified SE Ranking affiliate destination relevant to readers evaluating this workflow; no sales forecast.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Buyer requirements for technical crawlers across tools, not SE Ranking-specific issue prioritization or full-product review.",
+        "checkedRoutes": [
+          "/categories/seo-tools/",
+          "/guides/se-ranking-website-audit-priority/",
+          "/reviews/se-ranking/"
+        ]
+      }
+    },
+    {
+      "id": "interactive-product-demo-examples",
+      "title": "Interactive Product Demo Examples: Five Patterns for SaaS Buyers",
+      "source": "scheduled-content/pages/guides/interactive-product-demo-examples/index.astro",
+      "destination": "src/pages/guides/interactive-product-demo-examples/index.astro",
+      "publishAt": "2026-12-30T01:00:00Z",
+      "bundleId": "editorial-2026-12-30",
+      "status": "queued",
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "interactive product demo examples",
+        "volume": 10,
+        "cpc": null,
+        "adsCompetition": "LOW",
+        "organicDifficulty": null,
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "informational",
+        "intentSource": "editorial assessment",
+        "commercial": "Verified Guideflow affiliate destination relevant to readers evaluating this workflow; no sales forecast.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Worked examples by buyer objective rather than script writing, capture workflow or software purchasing.",
+        "checkedRoutes": [
+          "/guides/interactive-product-demo-script/",
+          "/guides/interactive-demo-storyboard-template/",
+          "/guides/clickable-product-demo-from-screenshots/",
+          "/guides/sales-demo-software/"
+        ]
+      }
+    },
+    {
+      "id": "email-marketing-software",
+      "title": "Email Marketing Software: Choose by List Size, Automation and Total Cost",
+      "source": "scheduled-content/pages/guides/email-marketing-software/index.astro",
+      "destination": "src/pages/guides/email-marketing-software/index.astro",
+      "publishAt": "2026-12-31T01:00:00Z",
+      "bundleId": "editorial-2026-12-31",
+      "status": "queued",
+      "dependencies": [],
+      "keywordApproval": {
+        "keyword": "email marketing software",
+        "volume": 165000,
+        "cpc": 92,
+        "adsCompetition": "LOW",
+        "organicDifficulty": 68,
+        "sourceGroup": "systeme",
+        "evidenceDate": "2026-12-02",
+        "market": "US",
+        "language": "en",
+        "intent": "commercial",
+        "intentSource": "DataForSEO",
+        "commercial": "Verified Systeme.io affiliate destination relevant to readers evaluating this workflow; no sales forecast.",
+        "overlapStatus": "reviewed_distinct_intent",
+        "overlapReason": "Email-specific software selection and economics, not broad automation category or a vendor-specific setup and troubleshooting guide.",
+        "checkedRoutes": [
+          "/categories/marketing-automation/",
+          "/guides/systeme-io-tag-email-sequence/",
+          "/guides/systeme-io-welcome-email-troubleshooting/",
+          "/best/all-in-one-marketing-platforms/"
+        ]
+      }
     }
   ]
 }

@@ -754,6 +754,35 @@
       "cpc": null,
       "adsCompetition": null,
       "organicDifficulty": null
+    },
+    {
+      "keyword": "google ads keyword planner",
+      "volume": 6600,
+      "cpc": 24.85,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": 22,
+      "sourceGroup": "mangools"
+    },
+    {
+      "keyword": "seo audit tools",
+      "volume": 1600,
+      "cpc": 28,
+      "adsCompetition": "LOW",
+      "organicDifficulty": 81,
+      "sourceGroup": "mangools"
+    },
+    {
+      "keyword": "email marketing software",
+      "volume": 165000,
+      "cpc": 92,
+      "adsCompetition": "LOW",
+      "organicDifficulty": 68,
+      "sourceGroup": "systeme"
     }
-  ]
+  ],
+  "additionalSource": {
+    "path": "elgaross-pixel/athena-analytics:reports/dataforseo/editorial-keywords-2026-12-02.json",
+    "date": "2026-12-02",
+    "note": "Appended exact keyword-idea rows with sourceGroup, not inferred from related phrases."
+  }
 }
