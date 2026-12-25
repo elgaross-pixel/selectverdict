@@ -388,7 +388,7 @@
       "destination": "src/pages/guides/rank-tracking-software/index.astro",
       "publishAt": "2026-12-25T01:00:00Z",
       "bundleId": "editorial-2026-12-25",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "rank tracking software",
@@ -410,7 +410,8 @@
           "/categories/seo-tools/",
           "/compare/se-ranking-vs-mangools/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-25T03:12:52.350Z"
     },
     {
       "id": "sales-demo-software",

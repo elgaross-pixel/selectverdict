@@ -175,9 +175,15 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/rank-tracking-software/",
+    "title": "Rank Tracking Software: How to Choose for SEO Reporting",
+    "description": "Choose rank tracking software by update frequency, keyword capacity, markets, device coverage and reporting costs. Compare SE Ranking and Mangools using documented capabilities."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/se-ranking-website-audit-priority/",
     "title": "SE Ranking Website Audit: SEO Audit Checklist and Priorities",
-    "description": "Use an SEO audit checklist to prioritize SE Ranking website audit findings by affected pages and business risk."
+    "description": "Use a practical SE Ranking website audit checklist with a priority matrix, verification steps and examples of misleading HTTP 200 responses."
   },
   {
     "type": "Guides",
