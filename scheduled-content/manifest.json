@@ -420,7 +420,7 @@
       "destination": "src/pages/guides/sales-demo-software/index.astro",
       "publishAt": "2026-12-26T01:00:00Z",
       "bundleId": "editorial-2026-12-26",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "sales demo software",
@@ -442,7 +442,8 @@
           "/guides/guideflow-free-plan/",
           "/guides/interactive-demo-analytics/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-26T03:07:35.685Z"
     },
     {
       "id": "google-ads-keyword-planner",

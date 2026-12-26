@@ -181,6 +181,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/sales-demo-software/",
+    "title": "Sales Demo Software: How to Choose for B2B SaaS",
+    "description": "Evaluate sales demo software for live calls, self-guided demos and follow-up, with a practical pilot checklist and Guideflow as one candidate."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/se-ranking-website-audit-priority/",
     "title": "SE Ranking Website Audit: SEO Audit Checklist and Priorities",
     "description": "Use a practical SE Ranking website audit checklist with a priority matrix, verification steps and examples of misleading HTTP 200 responses."
