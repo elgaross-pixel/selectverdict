@@ -452,7 +452,7 @@
       "destination": "src/pages/guides/google-ads-keyword-planner/index.astro",
       "publishAt": "2026-12-27T01:00:00Z",
       "bundleId": "editorial-2026-12-27",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "google ads keyword planner",
@@ -473,7 +473,8 @@
           "/categories/seo-tools/",
           "/guides/mangools-low-difficulty-keyword-serp-triage/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-27T06:42:23.923Z"
     },
     {
       "id": "keyword-research-tools",
