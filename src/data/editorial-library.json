@@ -157,6 +157,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/keyword-research-tools/",
+    "title": "Keyword Research Tools: Compare Discovery, Difficulty and Workflow",
+    "description": "Compare keyword research tools by usable keyword discovery, market coverage, organic difficulty, exports and subscription capacity."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/mangools-weekly-rank-tracking/",
     "title": "Mangools SERPWatcher: A Weekly SEO Rank Tracking Routine",
     "description": "Build a weekly SEO rank tracking routine with Mangools SERPWatcher and a fixed comparison window."

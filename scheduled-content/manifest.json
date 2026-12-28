@@ -483,7 +483,7 @@
       "destination": "src/pages/guides/keyword-research-tools/index.astro",
       "publishAt": "2026-12-28T01:00:00Z",
       "bundleId": "editorial-2026-12-28",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "keyword research tools",
@@ -505,7 +505,8 @@
           "/guides/se-ranking-competitor-keyword-gap/",
           "/compare/se-ranking-vs-mangools/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-28T01:20:26.569Z"
     },
     {
       "id": "seo-audit-tools",
