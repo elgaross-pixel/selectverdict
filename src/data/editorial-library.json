@@ -205,6 +205,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/seo-audit-tools/",
+    "title": "SEO Audit Tools: How to Choose a Crawler and Verify Its Findings",
+    "description": "Compare SEO audit tools by crawl coverage, evidence, issue reporting and validation against first-party index data."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/seo-tools-benchmark-1/",
     "title": "SEO Benchmarking Tools: SE Ranking vs. Mangools Hands-On Test",
     "description": "Compare SEO benchmarking tools using 25 frozen keywords, six SERPs, rank tracking and backlinks. See actual coverage, missing results and limitations from our September test."

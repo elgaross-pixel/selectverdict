@@ -515,7 +515,7 @@
       "destination": "src/pages/guides/seo-audit-tools/index.astro",
       "publishAt": "2026-12-29T01:00:00Z",
       "bundleId": "editorial-2026-12-29",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "seo audit tools",
@@ -537,7 +537,8 @@
           "/guides/se-ranking-website-audit-priority/",
           "/reviews/se-ranking/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-29T03:46:01.139Z"
     },
     {
       "id": "interactive-product-demo-examples",
