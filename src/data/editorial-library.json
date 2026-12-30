@@ -127,6 +127,12 @@
   },
   {
     "type": "Guides",
+    "href": "/guides/interactive-product-demo-examples/",
+    "title": "Interactive Product Demo Examples: Five Patterns for SaaS Buyers",
+    "description": "Five illustrative interactive product demo examples for onboarding, evaluation, sales follow-up and feature discovery, with a public showcase for inspiration."
+  },
+  {
+    "type": "Guides",
     "href": "/guides/interactive-demo-vs-video/",
     "title": "Interactive Product Demo vs. Product Demo Video: Which Should You Build?",
     "description": "Compare interactive product demos and product demo videos by buyer intent, production effort and maintenance cost."

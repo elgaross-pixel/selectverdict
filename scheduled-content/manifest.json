@@ -547,7 +547,7 @@
       "destination": "src/pages/guides/interactive-product-demo-examples/index.astro",
       "publishAt": "2026-12-30T01:00:00Z",
       "bundleId": "editorial-2026-12-30",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "interactive product demo examples",
@@ -569,7 +569,8 @@
           "/guides/clickable-product-demo-from-screenshots/",
           "/guides/sales-demo-software/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-30T01:56:04.855Z"
     },
     {
       "id": "email-marketing-software",
