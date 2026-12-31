@@ -579,7 +579,7 @@
       "destination": "src/pages/guides/email-marketing-software/index.astro",
       "publishAt": "2026-12-31T01:00:00Z",
       "bundleId": "editorial-2026-12-31",
-      "status": "queued",
+      "status": "published",
       "dependencies": [],
       "keywordApproval": {
         "keyword": "email marketing software",
@@ -602,7 +602,8 @@
           "/guides/systeme-io-welcome-email-troubleshooting/",
           "/best/all-in-one-marketing-platforms/"
         ]
-      }
+      },
+      "publishedAt": "2026-12-31T06:47:15.719Z"
     }
   ]
 }
